@@ -24,6 +24,7 @@ Language AI from the ground up: tokens, a bag of words, reading the mood of a se
 |---|---|---|
 | [`unit-08.ipynb`](unit-08.ipynb) | Notebook with every program in book order, and the output the book prints under each one | Press **Open in Colab** above, or open it in Jupyter |
 | [`unit-08.py`](unit-08.py) | The same programs as one plain Python file, with the book's output as comments | Open it in Thonny or IDLE and press Run |
+| [`practice-08.ipynb`](practice-08.ipynb) | Practice challenges with hints, built on this unit's programs | Use the green practice button in the Practice section below, or open it in Jupyter |
 
 > [!IMPORTANT]
 > Run the programs in order, from top to bottom. Later programs use what earlier ones made.
@@ -46,6 +47,43 @@ Language AI from the ground up: tokens, a bag of words, reading the mood of a se
 
 > [!NOTE]
 > One line in this unit is printed on its own to explain an idea. It is kept as text in the notebook, because it only runs inside the longer program that follows it.
+
+## Practice
+
+<a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-08/practice-08.ipynb"><img src="https://img.shields.io/badge/Open%20the%20practice%20notebook%20in%20Colab-16A34A?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open the practice notebook in Colab"></a>
+
+Short challenges built on this unit's programs. Run the setup cell first: it rebuilds what the book's programs made. Open a hint only when you are stuck. Your teacher has the answers.
+
+| # | Type | Challenge | What you do |
+|---|---|---|---|
+| 1 | <img src="https://img.shields.io/badge/%F0%9F%94%AE%20Predict-2563EB?style=flat-square" alt="🔮 Predict"> | **Splitting a message** | Before you run, write the tokens you expect from this message. |
+| 2 | <img src="https://img.shields.io/badge/%F0%9F%90%9E%20Fix-DC2626?style=flat-square" alt="🐞 Fix"> | **"Not clean" is not good** | The book's mood counter scores "The canteen is not clean." as +1. |
+| 3 | <img src="https://img.shields.io/badge/%F0%9F%94%A7%20Change-7C3AED?style=flat-square" alt="🔧 Change"> | **One spelling for one word** | The book counted 7 different tokens in three Roman Urdu messages that all mean the same thing. |
+| 4 | <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Extend-16A34A?style=flat-square" alt="🚀 Extend"> | **A next-word guesser of your own** | Build the book's next-word table from the notices below, then let it write five words starting from "the". |
+
+## Common mistakes
+
+<details>
+<summary><code>LookupError: Resource punkt_tab not found</code></summary>
+
+Run the setup cell. It downloads the three word lists the book asks the teacher to download once.
+
+</details>
+
+<details>
+<summary>Every word counted twice, as "The" and "the"</summary>
+
+Lower-case the words first with `.lower()`.
+
+</details>
+
+<details>
+<summary><code>KeyError</code> in the next-word guesser</summary>
+
+The word has nothing after it in the text, for example the last word. Give it a longer text, or stop when the word is missing.
+
+</details>
+
 
 ---
 
