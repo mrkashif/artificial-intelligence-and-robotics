@@ -1,0 +1,13 @@
+question,intent,answer
+Do we have lab on Thursday,timetable,The timetable is on the notice board outside the office and in the class group. Lab periods are on Tuesday and Thursday.
+Is the library open after 4,library,The library opens at 8 in the morning and closes at 4. You may borrow two books for two weeks.
+Do I have to sign in at the lab,lab_rules,"Lab rules: sign the register, no food or drink, save your work to your own folder, and report any fault to the lab assistant."
+Where do lost things go,lost_found,Lost property is kept at the office. Ask the office assistant and describe the item.
+Where is the exam timetable,exam_dates,The exam schedule is announced by the office two weeks before the exams. Check the notice board.
+What if I was absent yesterday,leave,"For leave, bring a signed note from a parent to the class teacher before the day, or on the first day back."
+Do we have a winter uniform,uniform,"The uniform is the college shalwar kameez with the badge. On lab days, closed shoes."
+Does the canteen open before assembly,canteen,The canteen is open at break and after the last period. It does not serve during class.
+When is the last bus,transport,The college bus leaves the main gate at 2:15. Metro feeder stops are two minutes' walk from the gate.
+Is there someone I can talk to,counsellor,The counsellor is available in room 4 on Monday and Wednesday. You can also leave a note in the box outside.
+Can first-years join the club,club,The AI club meets on Wednesday after the last period in the lab. Everyone is welcome.
+Are you there,greeting,"Assalam o Alaikum. I am the college helper. Ask me about the timetable, the library, the lab, exams, leave, the bus or the clubs."

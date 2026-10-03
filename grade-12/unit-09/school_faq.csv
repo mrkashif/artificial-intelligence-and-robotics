@@ -1,0 +1,49 @@
+question,intent,answer
+When is the lab period,timetable,The timetable is on the notice board outside the office and in the class group. Lab periods are on Tuesday and Thursday.
+What is the timetable for today,timetable,The timetable is on the notice board outside the office and in the class group. Lab periods are on Tuesday and Thursday.
+Which day is the computer lab,timetable,The timetable is on the notice board outside the office and in the class group. Lab periods are on Tuesday and Thursday.
+Where can I see the class timetable,timetable,The timetable is on the notice board outside the office and in the class group. Lab periods are on Tuesday and Thursday.
+When does the library open,library,The library opens at 8 in the morning and closes at 4. You may borrow two books for two weeks.
+How many books can I borrow,library,The library opens at 8 in the morning and closes at 4. You may borrow two books for two weeks.
+What time does the library close,library,The library opens at 8 in the morning and closes at 4. You may borrow two books for two weeks.
+For how long can I keep a library book,library,The library opens at 8 in the morning and closes at 4. You may borrow two books for two weeks.
+What are the lab rules,lab_rules,"Lab rules: sign the register, no food or drink, save your work to your own folder, and report any fault to the lab assistant."
+Can I eat in the computer lab,lab_rules,"Lab rules: sign the register, no food or drink, save your work to your own folder, and report any fault to the lab assistant."
+Where do I save my work in the lab,lab_rules,"Lab rules: sign the register, no food or drink, save your work to your own folder, and report any fault to the lab assistant."
+Who do I tell if a computer is broken,lab_rules,"Lab rules: sign the register, no food or drink, save your work to your own folder, and report any fault to the lab assistant."
+I lost my calculator,lost_found,Lost property is kept at the office. Ask the office assistant and describe the item.
+Where is lost and found,lost_found,Lost property is kept at the office. Ask the office assistant and describe the item.
+Someone left a bag in class,lost_found,Lost property is kept at the office. Ask the office assistant and describe the item.
+I cannot find my water bottle,lost_found,Lost property is kept at the office. Ask the office assistant and describe the item.
+When are the exams,exam_dates,The exam schedule is announced by the office two weeks before the exams. Check the notice board.
+What is the date of the final exam,exam_dates,The exam schedule is announced by the office two weeks before the exams. Check the notice board.
+Has the exam schedule been announced,exam_dates,The exam schedule is announced by the office two weeks before the exams. Check the notice board.
+When is the mid-term,exam_dates,The exam schedule is announced by the office two weeks before the exams. Check the notice board.
+How do I apply for leave,leave,"For leave, bring a signed note from a parent to the class teacher before the day, or on the first day back."
+I need a day off tomorrow,leave,"For leave, bring a signed note from a parent to the class teacher before the day, or on the first day back."
+Who do I give my leave note to,leave,"For leave, bring a signed note from a parent to the class teacher before the day, or on the first day back."
+Can I take leave for a wedding,leave,"For leave, bring a signed note from a parent to the class teacher before the day, or on the first day back."
+What is the uniform,uniform,"The uniform is the college shalwar kameez with the badge. On lab days, closed shoes."
+Can I wear sports shoes,uniform,"The uniform is the college shalwar kameez with the badge. On lab days, closed shoes."
+What should I wear on lab day,uniform,"The uniform is the college shalwar kameez with the badge. On lab days, closed shoes."
+Is the badge compulsory,uniform,"The uniform is the college shalwar kameez with the badge. On lab days, closed shoes."
+When is the canteen open,canteen,The canteen is open at break and after the last period. It does not serve during class.
+Can I buy food during class,canteen,The canteen is open at break and after the last period. It does not serve during class.
+Is the canteen open after college,canteen,The canteen is open at break and after the last period. It does not serve during class.
+What time is break,canteen,The canteen is open at break and after the last period. It does not serve during class.
+What time does the college bus leave,transport,The college bus leaves the main gate at 2:15. Metro feeder stops are two minutes' walk from the gate.
+Is there a metro stop nearby,transport,The college bus leaves the main gate at 2:15. Metro feeder stops are two minutes' walk from the gate.
+How do I get home by metro,transport,The college bus leaves the main gate at 2:15. Metro feeder stops are two minutes' walk from the gate.
+Where does the bus leave from,transport,The college bus leaves the main gate at 2:15. Metro feeder stops are two minutes' walk from the gate.
+I want to talk to the counsellor,counsellor,The counsellor is available in room 4 on Monday and Wednesday. You can also leave a note in the box outside.
+When is the counsellor available,counsellor,The counsellor is available in room 4 on Monday and Wednesday. You can also leave a note in the box outside.
+Where is the counsellor's room,counsellor,The counsellor is available in room 4 on Monday and Wednesday. You can also leave a note in the box outside.
+Can I meet the counsellor privately,counsellor,The counsellor is available in room 4 on Monday and Wednesday. You can also leave a note in the box outside.
+When does the AI club meet,club,The AI club meets on Wednesday after the last period in the lab. Everyone is welcome.
+How do I join the robotics club,club,The AI club meets on Wednesday after the last period in the lab. Everyone is welcome.
+Is there a coding club,club,The AI club meets on Wednesday after the last period in the lab. Everyone is welcome.
+Where does the club meet,club,The AI club meets on Wednesday after the last period in the lab. Everyone is welcome.
+Hello,greeting,"Assalam o Alaikum. I am the college helper. Ask me about the timetable, the library, the lab, exams, leave, the bus or the clubs."
+Hi there,greeting,"Assalam o Alaikum. I am the college helper. Ask me about the timetable, the library, the lab, exams, leave, the bus or the clubs."
+Assalam o Alaikum,greeting,"Assalam o Alaikum. I am the college helper. Ask me about the timetable, the library, the lab, exams, leave, the bus or the clubs."
+Good morning,greeting,"Assalam o Alaikum. I am the college helper. Ask me about the timetable, the library, the lab, exams, leave, the bus or the clubs."
