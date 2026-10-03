@@ -23,4 +23,4 @@ What it means for AI to be safe and to do what people intend, and what the next 
 
 ---
 
-<p align="center"><a href="../unit-01/">Previous: Unit 1</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-03/">Next: Unit 3</a></p>
+<p align="center"><a href="../unit-01/#readme">Previous: Unit 1</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-03/#readme">Next: Unit 3</a></p>

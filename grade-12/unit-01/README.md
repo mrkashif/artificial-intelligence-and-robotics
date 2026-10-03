@@ -23,4 +23,4 @@ Follow an intelligent system from end to end: the metro control room, a warehous
 
 ---
 
-<p align="center"><a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-02/">Next: Unit 2</a></p>
+<p align="center"><a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-02/#readme">Next: Unit 2</a></p>

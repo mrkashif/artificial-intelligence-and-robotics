@@ -23,4 +23,4 @@ Governance of AI and professional identity: who decides what a machine may do, a
 
 ---
 
-<p align="center"><a href="../unit-10/">Previous: Unit 10</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a></p>
+<p align="center"><a href="../unit-10/#readme">Previous: Unit 10</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a></p>

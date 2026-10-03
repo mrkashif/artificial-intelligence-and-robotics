@@ -49,4 +49,4 @@ Language AI from the ground up: tokens, a bag of words, reading the mood of a se
 
 ---
 
-<p align="center"><a href="../unit-07/">Previous: Unit 7</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-09/">Next: Unit 9</a></p>
+<p align="center"><a href="../unit-07/#readme">Previous: Unit 7</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-09/#readme">Next: Unit 9</a></p>

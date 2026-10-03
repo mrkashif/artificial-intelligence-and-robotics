@@ -37,4 +37,4 @@ Robots in extreme places: monsoon crossings, fire watch, collapsed structures an
 
 ---
 
-<p align="center"><a href="../unit-09/">Previous: Unit 9</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-11/">Next: Unit 11</a></p>
+<p align="center"><a href="../unit-09/#readme">Previous: Unit 9</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-11/#readme">Next: Unit 11</a></p>

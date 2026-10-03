@@ -48,4 +48,4 @@ The data in this book is made up for teaching. It is shaped like the real thing,
 
 ---
 
-<p align="center"><a href="../unit-03/">Previous: Unit 3</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-05/">Next: Unit 5</a></p>
+<p align="center"><a href="../unit-03/#readme">Previous: Unit 3</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-05/#readme">Next: Unit 5</a></p>
