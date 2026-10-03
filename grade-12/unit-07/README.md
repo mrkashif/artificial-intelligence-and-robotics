@@ -1,36 +1,63 @@
-# Unit 7: Vision and Data Science
+<p align="center">
+  <img src="../../assets/banners/grade-12-unit-07.svg" alt="Grade XII, Unit 7: Vision and Data Science" width="100%">
+</p>
 
-*Artificial Intelligence and Robotics, Grade XII*, pages 105 to 124.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unit-7-0B1F3A?style=flat-square" alt="Unit 7">
+  <img src="https://img.shields.io/badge/Area%20D-Machine%20Learning%20and%20AI%20Algorithms-EA580C?style=flat-square" alt="Area D Machine Learning and AI Algorithms">
+  <img src="https://img.shields.io/badge/Pages-105%20to%20124-0E7C7B?style=flat-square" alt="Pages 105 to 124">
+  <img src="https://img.shields.io/badge/Programs-9-7C3AED?style=flat-square" alt="Programs 9">
+  <a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-07/unit-07.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+</p>
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-07/unit-07.ipynb)
+<p align="center"><b>Author:</b> Muhammad Kashif, MS CS, PhD AI (In Progress)</p>
 
-This folder holds every program printed in Unit 7, in book order.
+---
 
-- **`unit-07.ipynb`** is the notebook. Open it in Colab with the button above, or in Jupyter.
-- **`unit-07.py`** is the same programs as one plain Python file, for Thonny or IDLE.
+## About this unit
 
-Run the programs in order. Later programs use what earlier ones made.
+Computer vision with OpenCV: greyscale, thresholds, edges and kernels. Then a full data science workflow on a winter of air-quality readings, from question to chart to decision.
+
+## Files in this folder
+
+| File | What it is | How to use it |
+|---|---|---|
+| [`unit-07.ipynb`](unit-07.ipynb) | Notebook with every program in book order, and the output the book prints under each one | Press **Open in Colab** above, or open it in Jupyter |
+| [`unit-07.py`](unit-07.py) | The same programs as one plain Python file, with the book's output as comments | Open it in Thonny or IDLE and press Run |
+| [`aqi_winter.csv`](aqi_winter.csv) | Data the programs open by name | Keep it in the same folder as the program |
+| [`margalla_frames.csv`](margalla_frames.csv) | Data the programs open by name | Keep it in the same folder as the program |
+| [`margalla_grids.npz`](margalla_grids.npz) | Data the programs open by name | Keep it in the same folder as the program |
+
+> [!IMPORTANT]
+> Run the programs in order, from top to bottom. Later programs use what earlier ones made.
 
 ## Programs in this unit
 
-| Page | Section | Book shows the output |
-|---|---|---|
-| 108 | Load, Grey, Threshold | Yes |
-| 109 | Finding Edges | Yes |
-| 111 | The Same Kernel in OpenCV | Yes |
-| 115 | Question, Data, Clean, Explore | Yes |
-| 116 | Chart, Then Decision | Yes |
-| 117 | Winter Air in Numbers | Yes |
-| 118 | What a Mean Hides | No output |
-| 120 | Lab Time | You find out |
-| 121 | Checkpoint: Unit 7 | Yes |
+| # | Page | Section | Starts with | Libraries it brings in | Output in the book |
+|---|---|---|---|---|---|
+| 1 | 108 | Load, Grey, Threshold | <code>import numpy as np</code> | `NumPy`, `cv` | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 2 | 109 | Finding Edges | <code>edges = cv2.Canny(grey, 100, 200)</code> | Uses what earlier programs made | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 3 | 111 | The Same Kernel in OpenCV | <code>k = np.array([[-1, -1, -1],</code> | Uses what earlier programs made | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 4 | 115 | Question, Data, Clean, Explore | <code>import pandas as pd</code> | `pandas` | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 5 | 116 | Chart, Then Decision | <code>import seaborn as sns</code> | `seaborn`, `matplotlib` | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 6 | 117 | Winter Air in Numbers | <code>import numpy as np</code> | `NumPy`, `pandas` | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| 7 | 118 | What a Mean Hides | <code>import matplotlib.pyplot as plt</code> | `matplotlib` | <img src="https://img.shields.io/badge/no%20output-lightgrey?style=flat-square" alt="no output"> |
+| 8 | 120 | Lab Time | <code>calm = air[&quot;wind_kmh&quot;] &lt; 5</code> | Uses what earlier programs made | <img src="https://img.shields.io/badge/you%20find%20out-EA580C?style=flat-square" alt="you find out"> |
+| 9 | 121 | Checkpoint: Unit 7 | <code>print(air[air[&quot;aqi&quot;] &gt; 150][&quot;month&quot;].val...</code> | Uses what earlier programs made | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
 
 ## Data files
 
-- `aqi_winter.csv`
-- `margalla_frames.csv`
-- `margalla_grids.npz`
+| File | Kind | Size | Contents | Opened on page |
+|---|---|---|---|---|
+| [`aqi_winter.csv`](aqi_winter.csv) | Table, 120 rows | 2 KB | `day`, `month`, `wind_kmh`, `aqi` | 117 |
+| [`margalla_frames.csv`](margalla_frames.csv) | Table, 300 rows | 7 KB | `frame_id`, `hour`, `temp_c`, `trigger_ms`, `label` | 115 |
+| [`margalla_grids.npz`](margalla_grids.npz) | NumPy arrays | 121 KB | `X` 600×16×16, `y` 600 | 108 |
 
-Keep these files in the same folder as the program. The code opens them by name, exactly as the book prints it.
+The data in this book is made up for teaching. It is shaped like the real thing, but it is not real readings.
 
-[Back to Grade XII](../README.md)
+> [!TIP]
+> **Lab programs** marked "you find out" have no printed output on purpose. Run them and see what happens.
+
+---
+
+<p align="center"><a href="../unit-06/">Previous: Unit 6</a> &nbsp;·&nbsp; <a href="../README.md"><b>Grade XII</b></a> &nbsp;·&nbsp; <a href="../unit-08/">Next: Unit 8</a></p>
