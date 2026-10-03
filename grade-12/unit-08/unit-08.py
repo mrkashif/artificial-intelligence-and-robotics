@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 8: Language AI: NLP and LLMs
 #
 # Every program from this unit, in book order.

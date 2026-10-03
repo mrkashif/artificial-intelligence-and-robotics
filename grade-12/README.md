@@ -1,6 +1,6 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 
-The programs and data for every unit of the Grade 12 book. Each unit has its own folder. Pick your unit below.
+The programs and data for every unit of the Grade XII textbook. Each unit has its own folder. Pick your unit below.
 
 | Unit | Title | Starts on page | Programs |
 |---|---|---|---|
@@ -32,4 +32,4 @@ Download the unit's folder, keep the data files beside the program, and run it i
 
 Every program here was run before printing, and its output matched the book. A different library version can change the last decimal place of a result, or the exact numbers a neural network learns. The idea the book teaches stays the same. If something is clearly wrong, report it as an issue on this repository and give the page number.
 
-[Back to all books](../README.md)
+[Back to all grades](../README.md)

@@ -1,8 +1,8 @@
 # Unit 9: Agentic AI and the Chatbot Build
 
-*Thinking Machines 12: Intelligent Futures*, pages 141 to 156.
+*Artificial Intelligence and Robotics, Grade XII*, pages 141 to 156.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/thinking-machines/blob/main/grade-12/unit-09/unit-09.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-09/unit-09.ipynb)
 
 This folder holds every program printed in Unit 9, in book order.
 
@@ -36,4 +36,4 @@ Keep these files in the same folder as the program. The code opens them by name,
 
 The nltk word lists are a one-time teacher download. The book says so, and the first cell of the notebook does it.
 
-[Back to Grade 12](../README.md)
+[Back to Grade XII](../README.md)

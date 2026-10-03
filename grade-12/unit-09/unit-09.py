@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 9: Agentic AI and the Chatbot Build
 #
 # Every program from this unit, in book order.

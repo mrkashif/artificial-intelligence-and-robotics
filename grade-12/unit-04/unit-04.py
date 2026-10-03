@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 4: Capstone: Build for Your Community
 #
 # Every program from this unit, in book order.

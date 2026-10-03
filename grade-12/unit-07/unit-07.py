@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 7: Vision and Data Science
 #
 # Every program from this unit, in book order.

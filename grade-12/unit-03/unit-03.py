@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 3: AI for Humanity
 #
 # Every program from this unit, in book order.

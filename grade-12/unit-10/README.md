@@ -1,8 +1,8 @@
 # Unit 10: Extreme Robotics
 
-*Thinking Machines 12: Intelligent Futures*, pages 157 to 178.
+*Artificial Intelligence and Robotics, Grade XII*, pages 157 to 178.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/thinking-machines/blob/main/grade-12/unit-10/unit-10.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-10/unit-10.ipynb)
 
 This folder holds every program printed in Unit 10, in book order.
 
@@ -23,4 +23,4 @@ Run the programs in order. Later programs use what earlier ones made.
 
 Keep these files in the same folder as the program. The code opens them by name, exactly as the book prints it.
 
-[Back to Grade 12](../README.md)
+[Back to Grade XII](../README.md)

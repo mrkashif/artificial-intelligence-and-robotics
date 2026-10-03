@@ -1,18 +1,18 @@
-# Thinking Machines
+# Artificial Intelligence and Robotics
 
-Code and data for the *Thinking Machines* AI & Robotics textbook series, Grades 6 to 12, written for the National Curriculum of Pakistan 2026.
+Code and data for the Artificial Intelligence and Robotics textbooks, Grades VI to XII, written for the National Curriculum of Pakistan 2026.
 
-Each book has its own folder. Inside it, each unit has its own folder with the unit's programs and the data they use.
+Each grade has its own folder. Inside it, each unit has its own folder with the unit's programs and the data they use.
 
-| Grade | Book | Status |
+| Grade | Textbook | Status |
 |---|---|---|
-| 6 | [Thinking Machines 6: My Smart World](grade-06/) | Coming soon |
-| 7 | [Thinking Machines 7: Machines Around Me](grade-07/) | Coming soon |
-| 8 | [Thinking Machines 8: Machines that Learn](grade-08/) | Coming soon |
-| 9 | [Thinking Machines 9: The Age of Autonomy](grade-09/) | Coming soon |
-| 10 | [Thinking Machines 10: Data, Models & Smart Cities](grade-10/) | Coming soon |
-| 11 | [Thinking Machines 11: Building Intelligence](grade-11/) | Coming soon |
-| 12 | [Thinking Machines 12: Intelligent Futures](grade-12/) | Available |
+| VI | [Artificial Intelligence and Robotics, Grade VI](grade-06/) | Coming soon |
+| VII | [Artificial Intelligence and Robotics, Grade VII](grade-07/) | Coming soon |
+| VIII | [Artificial Intelligence and Robotics, Grade VIII](grade-08/) | Coming soon |
+| IX | [Artificial Intelligence and Robotics, Grade IX](grade-09/) | Coming soon |
+| X | [Artificial Intelligence and Robotics, Grade X](grade-10/) | Coming soon |
+| XI | [Artificial Intelligence and Robotics, Grade XI](grade-11/) | Coming soon |
+| XII | [Artificial Intelligence and Robotics, Grade XII](grade-12/) | Available |
 
 ## Found a problem?
 

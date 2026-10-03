@@ -1,8 +1,8 @@
 # Unit 8: Language AI: NLP and LLMs
 
-*Thinking Machines 12: Intelligent Futures*, pages 125 to 140.
+*Artificial Intelligence and Robotics, Grade XII*, pages 125 to 140.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/thinking-machines/blob/main/grade-12/unit-08/unit-08.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-08/unit-08.ipynb)
 
 This folder holds every program printed in Unit 8, in book order.
 
@@ -32,4 +32,4 @@ Keep these files in the same folder as the program. The code opens them by name,
 
 The nltk word lists are a one-time teacher download. The book says so, and the first cell of the notebook does it.
 
-[Back to Grade 12](../README.md)
+[Back to Grade XII](../README.md)

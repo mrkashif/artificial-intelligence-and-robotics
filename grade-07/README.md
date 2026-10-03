@@ -1,5 +1,5 @@
-# Thinking Machines 7: Machines Around Me
+# Artificial Intelligence and Robotics, Grade VII
 
-The programs for this book will be added here, unit by unit.
+The programs for this textbook will be added here, unit by unit.
 
-[Back to all books](../README.md)
+[Back to all grades](../README.md)

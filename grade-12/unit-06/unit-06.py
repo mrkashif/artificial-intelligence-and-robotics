@@ -1,4 +1,4 @@
-# Thinking Machines 12: Intelligent Futures
+# Artificial Intelligence and Robotics, Grade XII
 # Unit 6: Deep Learning Frameworks
 #
 # Every program from this unit, in book order.
