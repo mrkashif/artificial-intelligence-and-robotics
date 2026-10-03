@@ -32,8 +32,8 @@ Audit two systems before you trust them: a shift planner like the unit's case, a
 
 ### What you will do
 
-1. **The shift planner, as it was bought.** Twelve workers, sixty late shifts to give out.
-2. **Add the override and a fair rule.** The case's supervisor had no way to change a shift by hand.
+1. **The shift planner, as it was first built.** Hatchium AI builds a shift planner for a parcel warehouse: twelve workers, sixty late shifts to give out.
+2. **Add the override and a fair rule.** In the unit's case, the supervisor had no way to change a shift by hand.
 3. **A CV ranker that learns the past.** Now 400 past applicants.
 4. **Delete the column. Is it fixed?** The dossier's engineers made certain words stop counting.
 5. **Test it on groups.** The unit's example rule says every hiring model must be tested on groups of applicants before launch.
@@ -42,7 +42,7 @@ Audit two systems before you trust them: a shift planner like the unit's case, a
 
 | # | Task | What you do |
 |---|---|---|
-| 1 | **Your recommendation, with conditions** | A company in Islamabad wants to buy the ranker from Step 4. |
+| 1 | **Your recommendation, with conditions** | Datamatics, a company in Islamabad, wants to buy the ranker from Step 4. |
 | 2 | **Train it on fair decisions** | Suppose past decisions had been fair, based on skill alone. |
 | 3 | **Five questions of your own** | The unit asks you to write a code of no more than five questions. |
 
