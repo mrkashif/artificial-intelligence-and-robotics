@@ -42,7 +42,7 @@ Audit two systems before you trust them: a shift planner like the unit's case, a
 
 | # | Task | What you do |
 |---|---|---|
-| 1 | **Your recommendation, with conditions** | Datamatics, a company in Islamabad, wants to buy the ranker from Step 4. |
+| 1 | **Your recommendation, with conditions** | MeshPros, a company in Islamabad, wants to buy the ranker from Step 4. |
 | 2 | **Train it on fair decisions** | Suppose past decisions had been fair, based on skill alone. |
 | 3 | **Five questions of your own** | The unit asks you to write a code of no more than five questions. |
 
