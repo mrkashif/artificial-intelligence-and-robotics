@@ -1,13 +1,32 @@
-import csv
+# cleaning.py: one function for each group of problems in Table 4.5
 
-rows = [["date", "city", "note"],
-        ["2026-06-17", "Quetta", "windy, dusty"],
-        ["2026-06-18", "Quetta", "clear"]]
+def fix_city(text):
+    return text.strip().title()
 
-with open("notes.csv", "w", newline="") as f:
-    writer = csv.writer(f)
+def fix_date(text):
+    text = text.strip()
+    if "/" in text:
+        parts = text.split("/")
+        text = parts[2] + "-" + parts[1] + "-" + parts[0]
+    return text
+
+def to_temp(text):
+    try:
+        value = float(text)
+    except ValueError:
+        return None
+    if value > 60:
+        value = value / 10
+    if value < -20 or value > 60:
+        return None
+    return value
+
+def drop_duplicates(rows):
+    seen = []
+    kept = []
     for row in rows:
-        writer.writerow(row)
-
-with open("notes.csv") as f:
-    print(f.read())
+        key = (row["date"], row["city"])
+        if key not in seen:
+            seen.append(key)
+            kept.append(row)
+    return kept

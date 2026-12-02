@@ -119,17 +119,17 @@ Students learn to tell real machine learning apart from ordinary automation, the
 
 ### Grade IX
 
-**[Artificial Intelligence and Robotics, Grade IX](grade-09/#readme)** <br><img src="https://img.shields.io/badge/programs-52-7C3AED?style=flat-square" alt="52 programs">
+**[Artificial Intelligence and Robotics, Grade IX](grade-09/#readme)** <br><img src="https://img.shields.io/badge/programs-38-7C3AED?style=flat-square" alt="38 programs">
 
 Students study the sense, think and act loop at the heart of every robot, and how AI reads the world through cameras and microphones. One unit follows AI into the smart home: comfort, learning and security. In Python they write functions and modules, then collect, clean and chart real data. The book closes on the laws of robotics, ethics and the first look at careers.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. [Sense, Think, Act: AI and Autonomous Robots](grade-09/unit-01/#readme) (6 programs)
-2. [Smart Homes](grade-09/unit-02/#readme) (3 programs)
-3. [Python: Functions, Modules and Programs](grade-09/unit-03/#readme) (23 programs)
-4. [Data: Collect, Clean and Explore](grade-09/unit-04/#readme) (17 programs)
+1. [Sense, Think, Act: AI and Autonomous Robots](grade-09/unit-01/#readme) (4 programs)
+2. [Smart Homes](grade-09/unit-02/#readme) (2 programs)
+3. [Python: Functions, Modules and Programs](grade-09/unit-03/#readme) (17 programs)
+4. [Data: Collect, Clean and Explore](grade-09/unit-04/#readme) (12 programs)
 5. [The Laws of Robotics](grade-09/unit-05/#readme) (2 programs)
 6. [Ethics and Careers](grade-09/unit-06/#readme) (1 program)
 
@@ -152,7 +152,7 @@ With Pandas and NumPy, students work with real datasets. They then meet the main
 
 ### Grade XI
 
-**[Artificial Intelligence and Robotics, Grade XI](grade-11/#readme)** <br><img src="https://img.shields.io/badge/programs-56-7C3AED?style=flat-square" alt="56 programs">
+**[Artificial Intelligence and Robotics, Grade XI](grade-11/#readme)** <br><img src="https://img.shields.io/badge/programs-42-7C3AED?style=flat-square" alt="42 programs">
 
 Students see AI at work in energy, smarter robots, Industry 4.0, health and farming. In Python they master the core language and object-oriented programming. They then compare classic machine learning with deep learning, build neural networks and learn to judge a model fairly. Robotics reaches swarms, vision and designs borrowed from nature. The book ends on real dilemmas, skills and pathways.
 
@@ -160,8 +160,8 @@ Students see AI at work in energy, smarter robots, Industry 4.0, health and farm
 <summary><b>Units in this book</b></summary>
 
 1. [AI, Data and Smarter Robots](grade-11/unit-01/#readme) (1 program)
-2. [Python: Core Concepts and Object-Oriented Programming](grade-11/unit-02/#readme) (30 programs)
-3. [Machine Learning, Deep Learning and Neural Networks](grade-11/unit-03/#readme) (20 programs)
+2. [Python: Core Concepts and Object-Oriented Programming](grade-11/unit-02/#readme) (22 programs)
+3. [Machine Learning, Deep Learning and Neural Networks](grade-11/unit-03/#readme) (14 programs)
 4. [Advanced Robotics](grade-11/unit-04/#readme) (4 programs)
 5. [Ethics, Skills and Careers](grade-11/unit-05/#readme) (1 program)
 
@@ -169,15 +169,15 @@ Students see AI at work in energy, smarter robots, Industry 4.0, health and farm
 
 ### Grade XII
 
-**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/programs-70-7C3AED?style=flat-square" alt="70 programs">
+**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/programs-60-7C3AED?style=flat-square" alt="60 programs">
 
 The final year brings everything together. Students practise classical machine learning with scikit-learn and deep learning with TensorFlow, Keras and PyTorch. They work with computer vision and data science, language AI and large language models, and build a chatbot that grows into an agent. Robotics goes to extreme places, and the book ends on ethics, guidelines and careers.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. [Machine Learning in Python: scikit-learn, TensorFlow and PyTorch](grade-12/unit-01/#readme) (24 programs)
-2. [Computer Vision, Data Science, Language AI and Agents](grade-12/unit-02/#readme) (30 programs)
+1. [Machine Learning in Python: scikit-learn, TensorFlow and PyTorch](grade-12/unit-01/#readme) (20 programs)
+2. [Computer Vision, Data Science, Language AI and Agents](grade-12/unit-02/#readme) (24 programs)
 3. [Robots for Extreme Environments](grade-12/unit-03/#readme) (11 programs)
 4. [Ethics, Guidelines and Careers](grade-12/unit-04/#readme) (5 programs)
 

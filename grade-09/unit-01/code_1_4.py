@@ -1,9 +1,16 @@
-wakes = 2000     # times the camera wakes in a day
-one_in = 50      # one wake in fifty has an animal in it
-card = 8000      # pictures the memory card can hold
+# One reading every hour, in degrees Celsius
+readings = [5, 6, 6, 7, 9, 10, 8, 6]
+low = 2
+high = 8
 
-saved = wakes
-print("No check:  ", saved, "a day,", int(card / saved), "days")
+outside = 0
+for temp in readings:
+    if temp < low or temp > high:
+        outside = outside + 1
+        print("Outside the safe range:", temp)
 
-saved = int(wakes / one_in)
-print("With check:", saved, "a day,", int(card / saved), "days")
+print("Readings outside the range:", outside)
+if outside > 0:
+    print("Warning: a health worker must check this box.")
+else:
+    print("The box stayed in the safe range.")

@@ -18,10 +18,10 @@
 
 ## Learning outcomes
 
-- [SLO: AI-09-F-01] Explain the importance of ethical practices in AI and Robotics.
-- [SLO: AI-09-F-02] Explain the need for ethical guidelines in AI and Robotics.
-- [SLO: AI-09-F-03] Discuss ethical challenges such as bias, privacy, and safety.
-- [SLO: AI-09-F-04] Identify specific job roles that use AI and robotics technologies.
+- [SLO: AI-10-F-01] Explain the importance of ethical practices in AI and Robotics.
+- [SLO: AI-10-F-02] Explain the need for ethical guidelines in AI and Robotics.
+- [SLO: AI-10-F-03] Discuss ethical challenges such as bias, privacy, and safety.
+- [SLO: AI-10-F-04] Identify specific job roles that use AI and robotics technologies.
 
 ## How to run
 

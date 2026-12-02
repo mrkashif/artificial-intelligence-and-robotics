@@ -1,9 +1,6 @@
-def add_print(a, b):
-    print(a + b)
+def show(t):
+    t = t + 100
+    return t
 
-def add_return(a, b):
-    return a + b
-
-x = add_print(2, 3)
-y = add_return(2, 3)
-print(x, y)
+t = 5
+print(show(t), t)

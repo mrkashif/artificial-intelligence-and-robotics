@@ -1,14 +1,16 @@
-def drop_duplicates(rows):
-    seen = []
-    kept = []
-    for row in rows:
-        key = (row["date"], row["city"])
-        if key not in seen:
-            seen.append(key)
-            kept.append(row)
-    return kept
+import statistics
+import towns
 
-days = [{"date": "2026-06-20", "city": "Quetta", "max_temp_c": 40.0},
-        {"date": "2026-06-20", "city": "Quetta", "max_temp_c": 40.0},
-        {"date": "2026-06-21", "city": "Quetta", "max_temp_c": 41.0}]
-print(len(days), "rows ->", len(drop_duplicates(days)), "rows")
+def five_numbers(values):
+    s = sorted(values)
+    half = len(s) // 2
+    lower = s[:half]
+    upper = s[len(s) - half:]
+    return [s[0], statistics.median(lower), statistics.median(s),
+            statistics.median(upper), s[-1]]
+
+for name, temps in [("Quetta", towns.quetta), ("Sibi", towns.sibi),
+                    ("Gwadar", towns.gwadar)]:
+    print(name, "mean", round(statistics.mean(temps), 1),
+          "range", max(temps) - min(temps))
+    print("  five numbers:", five_numbers(temps))

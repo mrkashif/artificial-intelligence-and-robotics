@@ -1,9 +1,12 @@
-def show_rules():
-    print("1. Switch off the fan when you leave.")
-    print("2. Close the water tap fully.")
-    print("3. Keep the lab door shut.")
+def draw_line():
+    print("=" * 26)
 
-print("Morning notice")
-show_rules()
-print("Evening notice")
-show_rules()
+def heading():
+    draw_line()
+    print("WEEKLY WATER REPORT")
+    draw_line()
+
+heading()
+print("Monday: 480 litres")
+print("Tuesday: 390 litres")
+draw_line()

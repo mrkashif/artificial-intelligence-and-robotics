@@ -1,9 +1,13 @@
 import csv
 
-with open("weather_raw.csv", newline="") as f:
-    rows = list(csv.DictReader(f))
+rows = [["date", "city", "note"],
+        ["2026-06-17", "Quetta", "windy, dusty"],
+        ["2026-06-18", "Quetta", "clear"]]
 
-print(len(rows), "records")
-print(rows[0])
-for row in rows[:4]:
-    print("[" + row["city"] + "]", "[" + row["max_temp_c"] + "]")
+with open("notes.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    for row in rows:
+        writer.writerow(row)
+
+with open("notes.csv") as f:
+    print(f.read())

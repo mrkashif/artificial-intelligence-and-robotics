@@ -5,4 +5,4 @@ import schedule
 week = [[6, 7], [6, 7], [6, 7, 21], [6, 7], [6, 7, 13], [8, 9], [8, 9, 21]]
 
 learned = schedule.busy_hours(week, 3)
-print("Heat the water at:", learned)
+print("Hot water is used at:", learned)

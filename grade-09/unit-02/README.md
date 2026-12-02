@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Grade-IX-0D9488?style=flat-square" alt="Grade IX">
   <img src="https://img.shields.io/badge/Unit-2-0B1F3A?style=flat-square" alt="Unit 2">
   <img src="https://img.shields.io/badge/Area%20B-Practical%20Applications-16A34A?style=flat-square" alt="Area B Practical Applications">
-  <img src="https://img.shields.io/badge/Programs-3-7C3AED?style=flat-square" alt="Programs 3">
+  <img src="https://img.shields.io/badge/Programs-2-7C3AED?style=flat-square" alt="Programs 2">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -39,7 +39,6 @@ To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ip
 |---|---|---|
 | 2.1 | schedule.py, a module that learns the busy hours | [`code_2_1.py`](code_2_1.py) |
 | 2.2 | Learning Haani's geyser schedule with the module | [`code_2_2.py`](code_2_2.py) |
-| 2.3 | Learning the weekdays and the weekend separately | [`code_2_3.py`](code_2_3.py) |
 
 ## Other files
 

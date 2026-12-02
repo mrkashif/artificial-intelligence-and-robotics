@@ -1,7 +1,10 @@
-def add_water(level, litres):
-    level = level + litres
-    return level
+import marks
 
-tank = 300
-tank = add_water(tank, 200)
-print("The tank now holds", tank, "litres.")
+subjects = {"English": 68, "Mathematics": 81, "Computer": 90}
+total = 0
+for name in subjects:
+    total = total + subjects[name]
+p = marks.percentage(total, 300)
+print("Total:", total, "out of 300")
+print("Percentage:", p)
+print("Grade:", marks.grade(p))

@@ -1,7 +1,5 @@
-def draw_line():
-    print("-" * 20)
+def to_fahrenheit(c):
+    return c * 9 / 5 + 32
 
-draw_line()
-for town in ["Quetta", "Sibi", "Gwadar"]:
-    print(town)
-    draw_line()
+print(to_fahrenheit(51))
+print(to_fahrenheit(38))

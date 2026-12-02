@@ -1,12 +1,9 @@
-def draw_line():
-    print("=" * 26)
+def add_print(a, b):
+    print(a + b)
 
-def heading():
-    draw_line()
-    print("WEEKLY WATER REPORT")
-    draw_line()
+def add_return(a, b):
+    return a + b
 
-heading()
-print("Monday: 480 litres")
-print("Tuesday: 390 litres")
-draw_line()
+x = add_print(2, 3)
+y = add_return(2, 3)
+print(x, y)

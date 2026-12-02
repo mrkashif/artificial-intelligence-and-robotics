@@ -1,4 +1,4 @@
-with open("towns.txt", "w") as f:
-    f.write("Gwadar\n")
-    f.write("Pasni\n")
-print("The file is written.")
+import tank
+
+for typed in ["480", "abc", "-5", "5000", "0"]:
+    print(typed, "->", tank.to_litres(typed))

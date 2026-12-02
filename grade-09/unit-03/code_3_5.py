@@ -1,5 +1,11 @@
-def to_fahrenheit(c):
-    return c * 9 / 5 + 32
+def band(temp):
+    if temp >= 45:
+        return "red"
+    if temp >= 40:
+        return "orange"
+    if temp >= 35:
+        return "yellow"
+    return "none"
 
-print(to_fahrenheit(51))
-print(to_fahrenheit(38))
+for t in [51, 44, 38, 33]:
+    print(t, band(t))

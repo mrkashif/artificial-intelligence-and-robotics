@@ -1,4 +1,4 @@
-# cleaning.py: the four cleaning functions of Codes 4.5 to 4.7, kept in one module.
+# cleaning.py: one function for each group of problems in Table 4.5
 
 def fix_city(text):
     return text.strip().title()

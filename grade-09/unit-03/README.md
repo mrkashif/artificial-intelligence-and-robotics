@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Grade-IX-0D9488?style=flat-square" alt="Grade IX">
   <img src="https://img.shields.io/badge/Unit-3-0B1F3A?style=flat-square" alt="Unit 3">
   <img src="https://img.shields.io/badge/Area%20C-Programming%20and%20Logical%20Thinking-7C3AED?style=flat-square" alt="Area C Programming and Logical Thinking">
-  <img src="https://img.shields.io/badge/Programs-23-7C3AED?style=flat-square" alt="Programs 23">
+  <img src="https://img.shields.io/badge/Programs-17-7C3AED?style=flat-square" alt="Programs 17">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -34,29 +34,23 @@ To see every program of the unit in one place, open [`unit-03.ipynb`](unit-03.ip
 
 | Code | Title | File |
 |---|---|---|
-| 3.1 | A Grade 8 program to warm up | [`code_3_1.py`](code_3_1.py) |
-| 3.2 | One function, called twice | [`code_3_2.py`](code_3_2.py) |
-| 3.3 | A function called inside a loop | [`code_3_3.py`](code_3_3.py) |
-| 3.4 | One function calls another function | [`code_3_4.py`](code_3_4.py) |
-| 3.5 | A function with one parameter and a return value | [`code_3_5.py`](code_3_5.py) |
-| 3.6 | A function with two parameters | [`code_3_6.py`](code_3_6.py) |
-| 3.7 | print() shows a value, but return gives it back | [`code_3_7.py`](code_3_7.py) |
-| 3.8 | A function that chooses with if and return | [`code_3_8.py`](code_3_8.py) |
-| 3.9 | Two functions for a result card | [`code_3_9.py`](code_3_9.py) |
-| 3.10 | A local variable does not change a global variable | [`code_3_10.py`](code_3_10.py) |
-| 3.11 | Returning a new value to the main program | [`code_3_11.py`](code_3_11.py) |
-| 3.12 | Using the math and statistics modules | [`code_3_12.py`](code_3_12.py) |
-| 3.13 | marks.py, a module of your own | [`code_3_13.py`](code_3_13.py) |
-| 3.14 | report_card.py uses the module | [`code_3_14.py`](code_3_14.py) |
-| 3.15 | class_result.py uses the same module | [`code_3_15.py`](code_3_15.py) |
-| 3.16 | Writing a file | [`code_3_16.py`](code_3_16.py) |
-| 3.17 | Reading a file | [`code_3_17.py`](code_3_17.py) |
-| 3.18 | Appending to a file | [`code_3_18.py`](code_3_18.py) |
-| 3.19 | Saving and loading a list of dictionaries | [`code_3_19.py`](code_3_19.py) |
-| 3.20 | tank.py, the module of the Water Log | [`code_3_20.py`](code_3_20.py) |
-| 3.21 | Testing the validation function alone | [`code_3_21.py`](code_3_21.py) |
-| 3.22 | water_log.py, the main program with a menu loop | [`code_3_22.py`](code_3_22.py) |
-| 3.23 | Proof that the readings were saved | [`code_3_23.py`](code_3_23.py) |
+| 3.1 | One function, called twice | [`code_3_1.py`](code_3_1.py) |
+| 3.2 | One function calls another function | [`code_3_2.py`](code_3_2.py) |
+| 3.3 | A function with one parameter and a return value | [`code_3_3.py`](code_3_3.py) |
+| 3.4 | print() shows a value, but return gives it back | [`code_3_4.py`](code_3_4.py) |
+| 3.5 | A function that chooses with if and return | [`code_3_5.py`](code_3_5.py) |
+| 3.6 | Two functions for a result card | [`code_3_6.py`](code_3_6.py) |
+| 3.7 | A local variable does not change a global variable | [`code_3_7.py`](code_3_7.py) |
+| 3.8 | Returning a new value to the main program | [`code_3_8.py`](code_3_8.py) |
+| 3.9 | Using the math and statistics modules | [`code_3_9.py`](code_3_9.py) |
+| 3.10 | marks.py, a module of your own | [`code_3_10.py`](code_3_10.py) |
+| 3.11 | report_card.py uses the module | [`code_3_11.py`](code_3_11.py) |
+| 3.12 | Writing a file | [`code_3_12.py`](code_3_12.py) |
+| 3.13 | Reading a file | [`code_3_13.py`](code_3_13.py) |
+| 3.14 | Appending to a file | [`code_3_14.py`](code_3_14.py) |
+| 3.15 | tank.py, the module of the Water Log | [`code_3_15.py`](code_3_15.py) |
+| 3.16 | Testing the validation function alone | [`code_3_16.py`](code_3_16.py) |
+| 3.17 | water_log.py, the main program with a menu loop | [`code_3_17.py`](code_3_17.py) |
 
 ## Other files
 
@@ -66,7 +60,6 @@ Keep these in the same folder as the programs.
 |---|
 | [`marks.py`](marks.py) |
 | [`tank.py`](tank.py) |
-| [`tank_log.txt`](tank_log.txt) |
 
 ---
 

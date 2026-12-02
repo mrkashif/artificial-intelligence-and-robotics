@@ -1,13 +1,16 @@
-def to_temp(text):
-    try:
-        value = float(text)
-    except ValueError:
-        return None
-    if value > 60:
-        value = value / 10
-    if value < -20 or value > 60:
-        return None
-    return value
+import csv
+import statistics
 
-for t in ["38", "", "forty-one", "450", "4500"]:
-    print("[" + t + "] ->", to_temp(t))
+with open("weather_clean.csv", newline="") as f:
+    rows = list(csv.DictReader(f))
+
+groups = {}
+for row in rows:
+    city = row["city"]
+    if city not in groups:
+        groups[city] = []
+    groups[city].append(float(row["max_temp_c"]))
+
+for city in groups:
+    mean = round(statistics.mean(groups[city]), 1)
+    print(city, groups[city], "mean:", mean)

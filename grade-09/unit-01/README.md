@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Grade-IX-0D9488?style=flat-square" alt="Grade IX">
   <img src="https://img.shields.io/badge/Unit-1-0B1F3A?style=flat-square" alt="Unit 1">
   <img src="https://img.shields.io/badge/Area%20A-Fundamentals%20of%20AI%20and%20Robotics-2563EB?style=flat-square" alt="Area A Fundamentals of AI and Robotics">
-  <img src="https://img.shields.io/badge/Programs-6-7C3AED?style=flat-square" alt="Programs 6">
+  <img src="https://img.shields.io/badge/Programs-4-7C3AED?style=flat-square" alt="Programs 4">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -38,10 +38,8 @@ To see every program of the unit in one place, open [`unit-01.ipynb`](unit-01.ip
 |---|---|---|
 | 1.1 | The Sense-Think-Act loop for a roof tank, minute by minute | [`code_1_1.py`](code_1_1.py) |
 | 1.2 | A single neuron learns the pump rule | [`code_1_2.py`](code_1_2.py) |
-| 1.3 | Ashar's line 18, with one mistake | [`code_1_3.py`](code_1_3.py) |
-| 1.4 | How long the memory card lasts, with and without a check | [`code_1_4.py`](code_1_4.py) |
-| 1.5 | Checking a vaccine box record against a safe range | [`code_1_5.py`](code_1_5.py) |
-| 1.6 | Umar's line 8, with one mistake | [`code_1_6.py`](code_1_6.py) |
+| 1.3 | How long the memory card lasts, with and without a check | [`code_1_3.py`](code_1_3.py) |
+| 1.4 | Checking a vaccine box record against a safe range | [`code_1_4.py`](code_1_4.py) |
 
 ## Other files
 
