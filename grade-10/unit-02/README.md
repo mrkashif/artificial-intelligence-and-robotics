@@ -72,7 +72,7 @@ Keep these in the same folder as the programs.
 | [`code_2_20.png`](code_2_20.png) |
 | [`code_2_6.png`](code_2_6.png) |
 | [`fruit_market.csv`](fruit_market.csv) |
-| [`kalam_yearbook.csv`](kalam_yearbook.csv) |
+| [`kalam_clean.csv`](kalam_clean.csv) |
 | [`kp_places.csv`](kp_places.csv) |
 | [`quetta_place.csv`](quetta_place.csv) |
 | [`sandal_workshops.csv`](sandal_workshops.csv) |

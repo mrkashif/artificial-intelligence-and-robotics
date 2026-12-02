@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error
 
-book = pd.read_csv("kalam_yearbook.csv")
+book = pd.read_csv("kalam_clean.csv")
 train = book[book["year"] <= 2020]
 test = book[book["year"] >= 2021]
 features = ["frost_nights", "rain_mm"]

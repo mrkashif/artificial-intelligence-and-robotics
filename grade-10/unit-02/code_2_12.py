@@ -1,6 +1,6 @@
 import pandas as pd
 
-book = pd.read_csv("kalam_yearbook.csv")
+book = pd.read_csv("kalam_clean.csv")
 book["good"] = book["yield_kg"] >= 6500
 book["rule"] = book["frost_nights"] <= 3
 right = (book["good"] == book["rule"]).sum()

@@ -1,7 +1,7 @@
 import pandas as pd
 from sklearn.linear_model import LinearRegression
 
-book = pd.read_csv("kalam_yearbook.csv")
+book = pd.read_csv("kalam_clean.csv")
 train = book[book["year"] <= 2020]
 model = LinearRegression()
 model.fit(train[["winter_temp"]], train["bloom_day"])

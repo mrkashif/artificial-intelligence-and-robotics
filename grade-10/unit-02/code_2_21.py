@@ -1,5 +1,5 @@
-stations = {"P": [2, 20], "Q": [3, 22], "R": [1, 19],
-            "S": [11, 33], "T": [12, 31], "U": [10, 32]}
+stations = {"Ayubia": [2, 20], "Murree": [3, 22], "Shogran": [1, 19],
+            "Bannu": [11, 33], "Karak": [12, 31], "Swabi": [10, 32]}
 centroids = [[2, 20], [3, 22]]
 for round_number in [1, 2, 3]:
     groups = [[], []]
@@ -18,4 +18,5 @@ for round_number in [1, 2, 3]:
             jul = jul + stations[name][1]
         size = len(groups[g])
         centroids[g] = [round(jan / size, 1), round(jul / size, 1)]
-    print("Round", round_number, groups, centroids)
+    print("Round", round_number, groups)
+    print("Centroids:", centroids)

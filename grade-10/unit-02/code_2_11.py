@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-book = pd.read_csv("kalam_yearbook.csv")
+book = pd.read_csv("kalam_clean.csv")
 train = book[book["year"] <= 2020]
 good = train[train["yield_kg"] >= 6500]
 poor = train[train["yield_kg"] < 6500]
