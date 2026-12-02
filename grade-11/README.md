@@ -4,8 +4,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Grade-XI-115E59?style=flat-square" alt="Grade XI">
-  <img src="https://img.shields.io/badge/Units-11-0E7C7B?style=flat-square" alt="Units 11">
-  <img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="code coming soon">
+  <img src="https://img.shields.io/badge/Units-5-0E7C7B?style=flat-square" alt="Units 5">
+  <img src="https://img.shields.io/badge/Programs-56-7C3AED?style=flat-square" alt="Programs 56">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -15,24 +15,17 @@
 
 ## About this book
 
-Students see AI at work in energy, smarter robots, Industry 4.0, health and farming. In Python they master the core language and object-oriented programming. They then compare classic machine learning with deep learning, build neural networks and learn to judge a model fairly. Robotics reaches swarms, vision and designs borrowed from nature. The book ends on real dilemmas, skills and pathways.
+This book has 5 units, from AI, Data and Smarter Robots to Ethics, Skills and Careers. 5 of them have programs, 56 in all, and each one is here.
 
-> [!NOTE]
-> The programs for this book are being added unit by unit. Each unit will get its own folder here, with a notebook, a plain Python file and its data.
+## Units
 
-## Units in this book
-
-1. AI Powers the World
-2. Smarter Robots
-3. Industry 4.0
-4. AI for Health & Harvest
-5. Core Python Mastery
-6. Object-Oriented Programming
-7. ML vs Deep Learning
-8. Neural Networks
-9. Evaluating Models
-10. Swarms, Vision & Bio-Design
-11. Dilemmas, Skills & Pathways
+| Unit | Title | Programs |
+|---|---|---|
+| 1 | [AI, Data and Smarter Robots](unit-01/#readme) | 1 |
+| 2 | [Python: Core Concepts and Object-Oriented Programming](unit-02/#readme) | 30 |
+| 3 | [Machine Learning, Deep Learning and Neural Networks](unit-03/#readme) | 20 |
+| 4 | [Advanced Robotics](unit-04/#readme) | 4 |
+| 5 | [Ethics, Skills and Careers](unit-05/#readme) | 1 |
 
 ---
 

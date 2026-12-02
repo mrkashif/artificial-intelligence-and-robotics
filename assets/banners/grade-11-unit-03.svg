@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Machine Learning, Deep Learning and Neural Networks. Code and data for Unit 3.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1F3A"/><stop offset="0.55" stop-color="#0E4D64"/><stop offset="1" stop-color="#0E7C7B"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset="0.2" stop-color="#16A34A"/><stop offset="0.4" stop-color="#7C3AED"/><stop offset="0.6" stop-color="#EA580C"/><stop offset="0.8" stop-color="#DC2626"/><stop offset="1" stop-color="#0D9488"/></linearGradient>
+    <clipPath id="card"><rect width="1280" height="340" rx="18"/></clipPath>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="12" height="340" fill="#EA580C" clip-path="url(#card)"/>
+  <g stroke="#5EEAD4" stroke-opacity="0.22" stroke-width="2" fill="none"><path d="M700 300 V262 H820 V232 H960"/><path d="M820 262 V300 H1000 V250 H1120 V290 H1220"/><path d="M960 232 H1080 V210 H1220"/><path d="M1120 250 V210"/></g>
+  <g fill="#5EEAD4" fill-opacity="0.4"><circle cx="700" cy="300" r="5"/><circle cx="820" cy="232" r="5"/><circle cx="960" cy="232" r="5"/><circle cx="1000" cy="300" r="5"/><circle cx="1220" cy="290" r="5"/><circle cx="1220" cy="210" r="5"/><circle cx="1120" cy="250" r="5"/><circle cx="820" cy="300" r="5"/></g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="78" fill="#99F6E4" font-size="20" font-weight="600" letter-spacing="3">GRADE XI  ·  UNIT 3</text>
+    <text x="64" y="148" fill="#FFFFFF" font-size="44" font-weight="700">Machine Learning, Deep Learning and Neural Networks</text>
+    <text x="64" y="194" fill="#CBD5E1" font-size="26">Code and data for Unit 3</text>
+    <rect x="64" y="226" width="300" height="5" rx="2.5" fill="#EA580C"/>
+    <text x="64" y="280" fill="#FFFFFF" font-size="24" font-weight="600">Muhammad Kashif</text><text x="64" y="310" fill="#99F6E4" font-size="19">MS CS, PhD AI (In Progress)</text>
+  </g>
+</svg>

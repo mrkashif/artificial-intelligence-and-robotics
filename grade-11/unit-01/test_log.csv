@@ -1,0 +1,6 @@
+batch_id,sun_hours,moisture_pct,grade
+T01,40.0,18.0,B
+T02,40.0,,A
+T03,40.0,150,A
+T04,40.0,-5,A
+T01,40.0,18.0,B
