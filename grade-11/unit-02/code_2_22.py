@@ -1,17 +1,14 @@
-class Rack:
-    def __init__(self, name, capacity):
-        self.name = name
-        self.capacity = capacity
-        self.batches = []
+import csv
+from dried import DriedBatch
 
-    def add(self, batch_id):
-        if len(self.batches) >= self.capacity:
-            return False
-        self.batches.append(batch_id)
-        return True
-
-
-rack = Rack("A", 2)
-print(rack.add("B001"), rack.add("B002"), rack.add("B003"))
-rack.batches.append("B004")
-print(len(rack.batches), "batches on a rack for", rack.capacity)
+with open("apricot_batches.csv") as f:
+    rows = list(csv.DictReader(f))
+differ = 0
+for row in rows:
+    batch = DriedBatch(row["batch_id"], float(row["weight_kg"]), 1)
+    batch.record_moisture(float(row["moisture_pct"]))
+    if batch.grade() != row["grade"]:
+        differ = differ + 1
+        print(row["batch_id"], row["moisture_pct"],
+              "program:", batch.grade(), "book:", row["grade"])
+print(differ, "of", len(rows), "batches differ")

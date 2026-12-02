@@ -1,12 +1,18 @@
-import rota
+class Rack:
+    def __init__(self, name, capacity):
+        self.name = name
+        self.capacity = capacity
+        self._batches = []
 
-tests = [(0, "Day 1 00:00"), (24, "Day 2 00:00"),
-         (29.22, "Day 2 05:13"), (168, "Day 8 00:00")]
-for hours, expected in tests:
-    got = rota.clock(hours)
-    print(hours, got, got == expected)
+    def add(self, batch):
+        if len(self._batches) >= self.capacity:
+            return False
+        self._batches.append(batch)
+        return True
 
-plan = rota.build_rota({"Rahim": 4, "Sakina": 2, "Ghulam": 6})
-name, hours, start = plan[-1]
-assert start + hours == 168
-print("Total check passed")
+    def batches(self):
+        """Return a copy of the list, so callers cannot change it."""
+        return list(self._batches)
+
+    def status(self):
+        return f"{len(self._batches)} of {self.capacity} places used"

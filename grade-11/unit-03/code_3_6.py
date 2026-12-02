@@ -1,15 +1,20 @@
-def neuron(inputs, weights, bias):
-    total = bias
-    for i in range(len(inputs)):
-        total = total + inputs[i] * weights[i]
-    return max(total, 0)
-
-s = 0 / 10
-t = -18 / 10
-hidden = [neuron([s, t], [-1, 0], 1),
-          neuron([s, t], [0, 1], 1),
-          neuron([s, t], [1, 0], -1)]
-print("Hidden layer:", hidden)
-total = 2 * hidden[0] + 1 * hidden[1] - 2 * hidden[2] - 1.5
-print("Output total:", total)
-print("Open?", total > 0)
+days = [[0.0, -1.8, 1], [0.0, 0.48, 1], [0.8, -1.72, 0], [0.5, -2.12, 0]]
+w_snow = 0.0
+w_temp = 0.0
+bias = 0.0
+print("epoch wrong w_snow w_temp bias")
+for epoch in range(1, 4):
+    wrong = 0
+    for s, t, answer in days:
+        total = w_snow * s + w_temp * t + bias
+        if total > 0:
+            guess = 1
+        else:
+            guess = 0
+        error = answer - guess
+        if error != 0:
+            wrong = wrong + 1
+        w_snow = w_snow + 0.1 * error * s
+        w_temp = w_temp + 0.1 * error * t
+        bias = bias + 0.1 * error
+    print(epoch, wrong, round(w_snow, 3), round(w_temp, 3), round(bias, 3))

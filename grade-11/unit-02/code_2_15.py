@@ -1,8 +1,8 @@
-import rota
+from batch import Batch
 
-kanal = rota.load_households("water_turns.csv")
-plan = rota.build_rota(kanal)
-for name, hours, start in plan:
-    print(f"{name:12} {hours:5.1f} hours  {rota.clock(start)}")
-name, hours, start = plan[-1]
-print("Water off at", rota.clock(start + hours))
+b1 = Batch("B001", 32.3, 3)
+b2 = Batch("B002", 27.6, 5)
+print(b1.days_drying(10), b2.days_drying(10))
+print(b1.status())
+print(b1)
+print(b2)

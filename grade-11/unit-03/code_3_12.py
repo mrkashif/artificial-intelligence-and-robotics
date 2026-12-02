@@ -1,10 +1,14 @@
-import numpy as np
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier
 
-picture = np.array([[0, 0, 9, 9, 9]] * 5)
-edge_filter = np.array([[-1, 0, 1]] * 3)
-result = np.zeros((3, 3), dtype=int)
-for row in range(3):
-    for col in range(3):
-        patch = picture[row:row + 3, col:col + 3]
-        result[row, col] = (patch * edge_filter).sum()
-print(result)
+log = pd.read_csv("road_log.csv")
+log["closed"] = 1 - log["open"]
+train = log[log["day"] <= 140]
+test = log[log["day"] >= 141]
+features = ["snowfall_cm", "min_temp_c", "days_since_snow"]
+for depth in [1, 2, 4, 8, 12]:
+    tree = DecisionTreeClassifier(max_depth=depth, random_state=0)
+    tree.fit(train[features], train["closed"])
+    a = tree.score(train[features], train["closed"])
+    b = tree.score(test[features], test["closed"])
+    print("Depth", depth, "train", round(a, 3), "test", round(b, 3))

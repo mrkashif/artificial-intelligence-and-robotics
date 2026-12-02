@@ -1,9 +1,7 @@
-bus_fare = 1200
-lunch = 850
-entry_tickets = 400
-STUDENTS = 5
-
-total_cost = bus_fare + lunch + entry_tickets
-share_each = total_cost / STUDENTS
-print("Total:", total_cost, "rupees")
-print("Each pays:", share_each, "rupees")
+household = "Hussain"
+kanal = 8
+hours_per_kanal = 168 / 46
+is_long_turn = kanal * hours_per_kanal > 12
+print(type(household), type(kanal))
+print(type(hours_per_kanal), type(is_long_turn))
+print(round(hours_per_kanal, 3), is_long_turn)

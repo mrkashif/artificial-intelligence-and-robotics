@@ -1,6 +1,7 @@
-text = input("Kanal of land: ")
-kanal = int(text)
-hours = kanal * 168 / 46
-print("You typed", text, "and its type is", type(text))
-print(f"{kanal} kanal gets {hours:.1f} hours")
-print("As text: " + str(round(hours, 1)) + " hours")
+print(2 + 3 * 4)
+print((2 + 3) * 4)
+print(2 * 3 ** 2)
+print(20 - 8 // 3 % 2)
+print(10 > 3 + 8)
+print(True or False and False)
+print(not 5 > 3 and 2 < 1)

@@ -1,15 +1,12 @@
-class Batch:
-    def __init__(self, batch_id, weight_kg, tray_day):
-        self.batch_id = batch_id
-        self.weight_kg = weight_kg
-        self.tray_day = tray_day
+from batch import Batch
+from dried import DriedBatch
+from rack import Rack
 
-    def days_drying(self, today):
-        return today - self.tray_day
-
-    def status(self):
-        return "drying"
-
-    def __str__(self):
-        text = f"Batch {self.batch_id}: {self.weight_kg} kg"
-        return text + f", tray day {self.tray_day}"
+graded = DriedBatch("B007", 30.5, 1)
+graded.record_moisture(15.9)
+rack = Rack("B", 32)
+rack.add(graded)
+things = [Batch("B010", 25.0, 4), graded, rack]
+for thing in things:
+    print(thing.status())
+print(len("apricot"), len([4, 2, 6]), len({"A": 1}))

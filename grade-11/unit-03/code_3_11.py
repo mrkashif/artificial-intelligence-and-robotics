@@ -1,10 +1,12 @@
 import pandas as pd
+from sklearn.metrics import precision_score, recall_score
 
 log = pd.read_csv("road_log.csv")
-s = log["snowfall_cm"] / 10
-t = log["min_temp_c"] / 10
-total = -0.08 * s + 0.04 * t + 0.1
-guess = (total > 0).astype(int)
-print("First four guesses:", guess[:4].tolist())
-print("First four answers:", log["open"][:4].tolist())
-print("Right:", int((guess == log["open"]).sum()), "of", len(log))
+log["closed"] = 1 - log["open"]
+test = log[log["day"] >= 141]
+heavy = test["snowfall_cm"] >= 8
+fresh_cold = (test["days_since_snow"] <= 1) & (test["min_temp_c"] < -4)
+guess = (heavy | fresh_cold).astype(int)
+print(pd.crosstab(test["closed"], guess, rownames=["real"], colnames=["guess"]))
+print("Precision:", round(precision_score(test["closed"], guess), 3))
+print("Recall:", round(recall_score(test["closed"], guess), 3))

@@ -1,7 +1,7 @@
-print(2 + 3 * 4)
-print((2 + 3) * 4)
-print(2 * 3 ** 2)
-print(20 - 8 // 3 % 2)
-print(10 > 3 + 8)
-print(True or False and False)
-print(not 5 > 3 and 2 < 1)
+start_hour = 29.22
+minutes = round(start_hour * 60)
+day = minutes // 1440 + 1
+hour = minutes // 60 % 24
+minute = minutes % 60
+print("Minutes from the start:", minutes)
+print(f"Day {day} {hour:02d}:{minute:02d}")

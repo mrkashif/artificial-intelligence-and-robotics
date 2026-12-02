@@ -1,13 +1,22 @@
-import numpy as np
 import pandas as pd
+from sklearn.neural_network import MLPClassifier
+import matplotlib.pyplot as plt
 
 log = pd.read_csv("road_log.csv")
-s = log["snowfall_cm"] / 10
-t = log["min_temp_c"] / 10
-h1 = np.maximum(-1 * s + 0 * t + 1, 0)
-h2 = np.maximum(0 * s + 1 * t + 1, 0)
-h3 = np.maximum(1 * s + 0 * t - 1, 0)
-total = 2 * h1 + 1 * h2 - 2 * h3 - 1.5
-guess = (total > 0).astype(int)
-print(round(total[0], 2), round(total[3], 2))
-print(int((guess == log["open"]).sum()), "of", len(log), "days right")
+X = log[["snowfall_cm", "min_temp_c"]] / 10
+y = log["open"]
+net = MLPClassifier(hidden_layer_sizes=(3,), activation="relu",
+                    learning_rate_init=0.01, max_iter=1000, random_state=2)
+net.fit(X, y)
+print("Epochs:", net.n_iter_)
+for epoch in range(0, net.n_iter_, 40):
+    print(epoch + 1, round(net.loss_curve_[epoch], 3))
+print("Weights from s:", net.coefs_[0][0].round(2))
+print("Weights from t:", net.coefs_[0][1].round(2))
+print("Hidden biases:", net.intercepts_[0].round(2))
+print("Right:", int((net.predict(X) == y).sum()), "of", len(log))
+plt.plot(net.loss_curve_)
+plt.xlabel("Epoch")
+plt.ylabel("Loss")
+plt.savefig("loss_curve.png")
+plt.show()
