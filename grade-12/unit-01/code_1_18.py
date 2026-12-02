@@ -1,18 +1,23 @@
-rain = [0, 1, 2, 3, 4]
-level = [46, 52, 82, 96, 124]
-w = 0.0
-b = 0.0
-rate = 0.05
-for epoch in range(1, 301):
-    loss = 0
-    grad_w = 0
-    grad_b = 0
-    for i in range(5):
-        miss = (w * rain[i] + b) - level[i]
-        loss = loss + miss ** 2 / 5
-        grad_w = grad_w + 2 * miss * rain[i] / 5
-        grad_b = grad_b + 2 * miss / 5
-    w = w - rate * grad_w
-    b = b - rate * grad_b
-    if epoch in [1, 2, 10, 50, 300]:
-        print(epoch, round(loss, 1), round(w, 2), round(b, 2))
+import keras
+import matplotlib.pyplot as plt
+from gauge import arrays
+X_train, y_train, X_test, y_test = arrays()
+keras.utils.set_random_seed(4)
+big = keras.Sequential()
+big.add(keras.Input(shape=(2,)))
+big.add(keras.layers.Dense(32, activation="relu"))
+big.add(keras.layers.Dense(32, activation="relu"))
+big.add(keras.layers.Dense(1, activation="sigmoid"))
+big.compile(loss="binary_crossentropy",
+            optimizer=keras.optimizers.Adam(0.01))
+h = big.fit(X_train, y_train, epochs=400, batch_size=92,
+            validation_split=0.25, verbose=0)
+loss, val = h.history["loss"], h.history["val_loss"]
+for e in [10, 40, 100, 200, 400]:
+    print(e, round(loss[e - 1], 3), round(val[e - 1], 3))
+plt.plot(loss, label="training")
+plt.plot(val, label="validation")
+plt.xlabel("Epoch")
+plt.ylabel("Loss")
+plt.legend()
+plt.show()

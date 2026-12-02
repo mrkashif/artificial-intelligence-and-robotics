@@ -1,12 +1,13 @@
-import pandas as pd
-import seaborn as sns
-import matplotlib.pyplot as plt
+from collections import Counter
+from nltk.tokenize import word_tokenize
+from nltk.corpus import stopwords
 
-air = pd.read_csv("aqi_winter.csv")
-calm = air["wind_kmh"] < 5
-print(air.groupby(calm)["aqi"].agg(["mean", "count"]).round(1))
-sns.boxplot(x=calm, y=air["aqi"])
-plt.title("AQI on calm and windy days (fictional data)")
-plt.xlabel("Calm day: wind under 5 km/h")
-plt.savefig("calm_days.png")
-plt.show()
+review = "The canteen is clean. The tea is good and the samosas are good."
+tokens = [t.lower() for t in word_tokenize(review) if t.isalpha()]
+bag = Counter(tokens)
+print(len(tokens), "tokens,", len(bag), "different")
+print(bag.most_common(3))
+
+stop = set(stopwords.words("english"))
+kept = [t for t in tokens if t not in stop]
+print(Counter(kept).most_common(3))

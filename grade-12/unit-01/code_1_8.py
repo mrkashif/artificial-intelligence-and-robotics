@@ -1,8 +1,12 @@
-from sklearn.tree import DecisionTreeClassifier, export_text
-X = [[0.0, 0.0], [0.0, 0.0], [13.0, 12.6], [0.0, 0.0], [22.5, 12.4],
-     [4.0, 11.9], [0.0, 0.0], [0.0, 41.3], [35.2, 18.7], [0.0, 0.0]]
-closed = [0, 0, 0, 0, 0, 0, 0, 1, 1, 0]
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.metrics import confusion_matrix
+from sklearn.metrics import precision_score, recall_score
+from gauge import load, three
+train, test = load()
 tree = DecisionTreeClassifier(max_depth=2, random_state=0)
-tree.fit(X, closed)
-print(export_text(tree, feature_names=["rain", "upstream"]))
-print(tree.predict([[0.0, 30.0], [25.0, 5.0]]))
+tree.fit(train[three], train["road_closed"])
+said = tree.predict(test[three])
+truth = test["road_closed"]
+print(confusion_matrix(truth, said, labels=[1, 0]))
+print(round(precision_score(truth, said), 3))
+print(round(recall_score(truth, said), 3))

@@ -1,20 +1,28 @@
-from nltk.tokenize import word_tokenize
+SLOTS = {"monday": [], "tuesday": ["11:00"],
+         "wednesday": ["9:00", "12:00"], "thursday": ["10:00"]}
+BOOKED = []
 
-good = {"clean", "good", "helpful", "quiet", "fast", "fresh"}
-bad = {"dirty", "slow", "cold", "noisy", "late", "stale"}
+def free_slots(day):
+    return SLOTS.get(day, [])
 
-def mood(review):
-    score = 0
-    for w in word_tokenize(review.lower()):
-        if w in good:
-            score = score + 1
-        if w in bad:
-            score = score - 1
-    return score
+def book_slot(day, time):
+    BOOKED.append(day + " at " + time)
+    return "booked"
 
-reviews = ["The library is quiet and the staff are helpful.",
-           "The bus was late again and the seats are dirty.",
-           "Fresh bread and fast service, but the tea was cold.",
-           "The canteen is not clean."]
-for r in reviews:
-    print(mood(r), r)
+goal = "one lab slot for the coding club"
+plan = ["monday", "tuesday", "wednesday", "thursday"]
+for day in plan:
+    slots = free_slots(day)
+    if len(BOOKED) > 0:
+        print(day, "-> goal met, nothing to do")
+    elif len(slots) == 0:
+        print(day, "-> no free slot")
+    else:
+        draft = day + " at " + slots[0]
+        answer = input("Book " + draft + "? Type yes or no: ")
+        if answer == "yes":
+            print(book_slot(day, slots[0]), draft)
+        else:
+            print("not booked:", draft)
+print("Goal:", goal)
+print("Result:", BOOKED)

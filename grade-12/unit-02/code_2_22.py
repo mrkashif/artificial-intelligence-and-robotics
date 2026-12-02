@@ -1,28 +1,16 @@
 import pandas as pd
+from rulebot import Chatbot, faq
+from learnbot import LearningBot
 
-faq = pd.read_csv("school_faq.csv")
-ANSWERS = dict(zip(faq["intent"], faq["answer"]))
-SORRY = "I do not know that. Please ask at the office."
-RULES = {"timetable": "timetable", "library": "library",
-         "lab": "lab_rules", "lost": "lost_found",
-         "exam": "exam_dates", "leave": "leave",
-         "uniform": "uniform", "canteen": "canteen",
-         "bus": "transport", "counsellor": "counsellor",
-         "club": "club", "hello": "greeting"}
-
-class Chatbot:
-    def __init__(self, name):
-        self.name = name
-        self.memory = []
-
-    def intent(self, question):
-        q = question.lower()
-        for word in RULES:
-            if word in q:
-                return RULES[word]
-        return None
-
-    def reply(self, question):
-        answer = ANSWERS.get(self.intent(question), SORRY)
-        self.memory.append((question, answer))
-        return answer
+bot = LearningBot("College Helper")
+bot.learn(faq["question"], faq["intent"])
+test = pd.read_csv("chat_eval.csv")
+for b in [Chatbot("Rules only"), bot]:
+    right = 0
+    for q, i in zip(test["question"], test["intent"]):
+        if b.intent(q) == i:
+            right = right + 1
+    print(b.name, right, "of", len(test))
+for q, i in zip(test["question"], test["intent"]):
+    if bot.intent(q) != i:
+        print(q, "| should be", i, "| said", bot.intent(q))

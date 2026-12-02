@@ -1,19 +1,22 @@
-from collections import Counter
+from nltk.tokenize import word_tokenize
 
-text = ("the library opens at eight . the canteen opens at nine . "
-        "the library closes at four . the bus leaves at four .")
-words = text.split()
-after = {}
-for i in range(len(words) - 1):
-    word = words[i]
-    if word not in after:
-        after[word] = Counter()
-    after[word][words[i + 1]] += 1
-print(after["at"].most_common())
+good = {"clean", "good", "helpful", "quiet", "fast", "fresh"}
+bad = {"dirty", "slow", "cold", "noisy", "late", "stale"}
 
-word = "the"
-line = [word]
-for step in range(4):
-    word = after[word].most_common(1)[0][0]
-    line.append(word)
-print(" ".join(line))
+def mood(review):
+    score = 0
+    sign = 1
+    for w in word_tokenize(review.lower()):
+        if w in ["not", "never", "n't"]:
+            sign = -1
+        if w in good:
+            score = score + sign
+            sign = 1
+        if w in bad:
+            score = score - sign
+            sign = 1
+    return score
+
+for r in ["The canteen is not clean.", "The bus is never late.",
+          "The tea is good.", "The library is not noisy but not clean."]:
+    print(mood(r), r)

@@ -1,21 +1,12 @@
-import torch
-from torch import nn
-from gauge import arrays
+import keras
+from gauge import load, arrays
+model = keras.models.load_model("gauge_net.keras")
+train, test = load()
 X_train, y_train, X_test, y_test = arrays()
-X = torch.tensor(X_train).float()
-y = torch.tensor(y_train).float().reshape(-1, 1)
-torch.manual_seed(5)
-net = nn.Sequential(nn.Linear(2, 3), nn.ReLU(),
-                    nn.Linear(3, 1), nn.Sigmoid())
-loss_fn = nn.BCELoss()
-opt = torch.optim.Adam(net.parameters(), lr=0.05)
-for epoch in range(1, 201):
-    opt.zero_grad()
-    loss = loss_fn(net(X), y)
-    loss.backward()
-    opt.step()
-    if epoch in [1, 20, 40, 100, 200]:
-        print(epoch, round(loss.item(), 3))
-said = (net(torch.tensor(X_test).float()) > 0.5).int().ravel().numpy()
-print("right:", (said == y_test).sum(), "of", len(y_test))
-torch.save(net.state_dict(), "gauge_net.pt")
+p = model.predict(X_test, verbose=0).ravel()
+warn = test.assign(score=p.round(2))
+warn = warn[warn["score"] > 0.5]
+warn = warn[["day", "rain_mm", "upstream_rain_mm", "score"]]
+warn.to_csv("warnings.csv", index=False)
+print(len(warn), "warning days written to warnings.csv")
+print(warn.head(3).to_string(index=False))

@@ -1,9 +1,10 @@
 from sklearn.tree import DecisionTreeClassifier
+from sklearn.model_selection import TimeSeriesSplit, cross_val_score
 from gauge import load, three
 train, test = load()
-for depth in [1, 2, 3, 5, None]:
+folds = TimeSeriesSplit(n_splits=5)
+for depth in [1, 2, 3, None]:
     tree = DecisionTreeClassifier(max_depth=depth, random_state=0)
-    tree.fit(train[three], train["road_closed"])
-    own = tree.score(train[three], train["road_closed"])
-    new = tree.score(test[three], test["road_closed"])
-    print(depth, tree.get_n_leaves(), round(own, 3), round(new, 3))
+    s = cross_val_score(tree, train[three], train["road_closed"],
+                        cv=folds, scoring="recall")
+    print(depth, s.round(2), round(s.mean(), 2))

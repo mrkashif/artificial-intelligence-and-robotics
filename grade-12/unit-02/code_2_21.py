@@ -1,28 +1,24 @@
-SLOTS = {"monday": [], "tuesday": ["11:00"],
-         "wednesday": ["9:00", "12:00"], "thursday": ["10:00"]}
-BOOKED = []
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+from rulebot import Chatbot
+from cleanwords import tokens
 
-def free_slots(day):
-    return SLOTS.get(day, [])
+class LearningBot(Chatbot):
+    threshold = 0.0
 
-def book_slot(day, time):
-    BOOKED.append(day + " at " + time)
-    return "booked"
+    def learn(self, questions, intents):
+        self.vec = CountVectorizer(analyzer=tokens)
+        counts = self.vec.fit_transform(questions)
+        self.model = MultinomialNB().fit(counts, intents)
 
-goal = "one lab slot for the coding club"
-plan = ["monday", "tuesday", "wednesday", "thursday"]
-for day in plan:
-    slots = free_slots(day)
-    if len(BOOKED) > 0:
-        print(day, "-> goal met, nothing to do")
-    elif len(slots) == 0:
-        print(day, "-> no free slot")
-    else:
-        draft = day + " at " + slots[0]
-        answer = input("Book " + draft + "? Type yes or no: ")
-        if answer == "yes":
-            print(book_slot(day, slots[0]), draft)
-        else:
-            print("not booked:", draft)
-print("Goal:", goal)
-print("Result:", BOOKED)
+    def guess(self, question):
+        counts = self.vec.transform([question])
+        probs = self.model.predict_proba(counts)[0]
+        best = probs.argmax()
+        return self.model.classes_[best], probs[best]
+
+    def intent(self, question):
+        found, conf = self.guess(question)
+        if conf < self.threshold:
+            return None
+        return found
