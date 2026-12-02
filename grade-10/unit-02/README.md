@@ -26,8 +26,10 @@
 ## How to run
 
 1. Download the program file you want from the table below.
-2. Open it in Thonny.
-3. Press F5 to run it.
+2. Download the files listed under "Other files" into the same folder.
+3. Install the packages these programs use, once. In Thonny, open Tools, then Manage packages, and install: `matplotlib`, `pandas`, `scikit-learn`.
+4. Open the program in Thonny.
+5. Press F5 to run it.
 
 To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ipynb) in Jupyter.
 

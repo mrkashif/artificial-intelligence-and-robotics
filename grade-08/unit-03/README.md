@@ -25,7 +25,7 @@
 ## How to run
 
 1. Download the program file you want from the table below.
-2. Open it in Thonny.
+2. Open the program in Thonny.
 3. Press F5 to run it.
 
 To see every program of the unit in one place, open [`unit-03.ipynb`](unit-03.ipynb) in Jupyter.

@@ -1,0 +1,13 @@
+fruit_id,size_mm,colour,decision,person_check
+A01,72,dark red,keep,good
+A02,68,pale red,throw,good
+A03,75,dark red,keep,good
+A04,55,green,throw,bad
+A05,70,pale red,throw,good
+A06,66,dark red,keep,good
+A07,74,pale red,keep,good
+A08,58,dark red,throw,bad
+A09,71,pale red,throw,good
+A10,69,green,keep,good
+A11,52,pale red,throw,bad
+A12,73,dark red,keep,good

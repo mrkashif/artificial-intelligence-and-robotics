@@ -1,77 +1,74 @@
 <p align="center">
-  <img src="../../assets/banners/grade-12-unit-01.svg" alt="Grade XII, Unit 1: Intelligent Systems End-to-End" width="100%">
+  <img src="../../assets/banners/grade-12-unit-01.svg" alt="Grade XII, Unit 1: Machine Learning in Python: scikit-learn, TensorFlow and PyTorch" width="100%">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Grade-XII-0B1F3A?style=flat-square" alt="Grade XII">
   <img src="https://img.shields.io/badge/Unit-1-0B1F3A?style=flat-square" alt="Unit 1">
-  <img src="https://img.shields.io/badge/Area%20A-Fundamentals%20of%20AI%20and%20Robotics-2563EB?style=flat-square" alt="Area A Fundamentals of AI and Robotics">
-  <img src="https://img.shields.io/badge/Pages-7%20to%2016-0E7C7B?style=flat-square" alt="Pages 7 to 16">
-  <img src="https://img.shields.io/badge/Explore-beyond%20the%20book-0D9488?style=flat-square" alt="Explore beyond the book">
+  <img src="https://img.shields.io/badge/Area%20C-Programming%20and%20Logical%20Thinking-7C3AED?style=flat-square" alt="Area C Programming and Logical Thinking">
+  <img src="https://img.shields.io/badge/Programs-24-7C3AED?style=flat-square" alt="Programs 24">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
 <p align="center"><b>Author:</b> Muhammad Kashif, MS CS, PhD AI (In Progress)</p>
 
 ---
 
-## About this unit
+# Unit 1: Machine Learning in Python: scikit-learn, TensorFlow and PyTorch
 
-Follow an intelligent system from end to end: the metro control room, a warehouse, and the planned city itself.
+## Learning outcomes
 
-> [!NOTE]
-> The book has no programs in this unit. The **Explore** notebook below turns the unit's main ideas into code you can run. It goes beyond the book, it is optional, and it uses only what you met in Grades XI and XII.
+- [SLO: AI-12-C-01] Evaluate classical machine learning models like linear regression and decision trees using Python libraries (e.g. scikit-learn, SciPy etc.)
+- [SLO: AI-12-C-02] Implement basic machine learning models for Python libraries (e.g. TensorFlow, PyTorch).
 
-## Explore: beyond the book
+## How to run
 
-<a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-01/explore-01.ipynb"><img src="https://img.shields.io/badge/Open%20the%20Explore%20notebook%20in%20Colab-0D9488?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open the Explore notebook in Colab"></a>
+1. Download the program file you want from the table below.
+2. Download the files listed under "Other files" into the same folder.
+3. Install the packages these programs use, once. In Thonny, open Tools, then Manage packages, and install: `matplotlib`, `numpy`, `pandas`, `scikit-learn`, `scipy`, `tensorflow`, `torch`.
+4. Open the program in Thonny.
+5. Press F5 to run it.
 
-Build a whole intelligent system for the nullah crossing, with all four parts from the unit: Sense, Reason, Act and Learn. Then find the person, break the sensor, and evaluate it with the unit's five questions.
+To see every program of the unit in one place, open [`unit-01.ipynb`](unit-01.ipynb) in Jupyter.
 
-| File | What it is | How to use it |
+## Programs in this unit
+
+| Code | Title | File |
 |---|---|---|
-| [`explore-01.ipynb`](explore-01.ipynb) | A guided walk-through: every step is working code with a short explanation, then tasks to try | Press the button above, or open it in Jupyter, and run the cells in order |
-| [`nullah_gauge.csv`](nullah_gauge.csv) | The gauge data from Units 3 to 6 | Keep it in the same folder as the notebook |
+| 1.1 | Checking the libraries and loading the gauge log | [`code_1_1.py`](code_1_1.py) |
+| 1.2 | The line of best fit, worked out with a loop | [`code_1_2.py`](code_1_2.py) |
+| 1.3 | The same line with scikit-learn | [`code_1_3.py`](code_1_3.py) |
+| 1.4 | A time split and the baseline's score | [`code_1_4.py`](code_1_4.py) |
+| 1.5 | Two lines fitted and scored on season 1 | [`code_1_5.py`](code_1_5.py) |
+| 1.6 | gauge.py, a module that loads and splits the gauge log | [`code_1_6.py`](code_1_6.py) |
+| 1.7 | Every model scored on season 2 | [`code_1_7.py`](code_1_7.py) |
+| 1.8 | scikit-learn grows the tree from the same ten days | [`code_1_8.py`](code_1_8.py) |
+| 1.9 | The gauge tree, grown from season 1 | [`code_1_9.py`](code_1_9.py) |
+| 1.10 | Deeper trees and overfitting | [`code_1_10.py`](code_1_10.py) |
+| 1.11 | The confusion matrix, precision and recall on season 2 | [`code_1_11.py`](code_1_11.py) |
+| 1.12 | Three models compared on the same days | [`code_1_12.py`](code_1_12.py) |
+| 1.13 | Choosing the depth with cross-validation | [`code_1_13.py`](code_1_13.py) |
+| 1.14 | One check in SciPy: is the gain real? | [`code_1_14.py`](code_1_14.py) |
+| 1.15 | Tensors in TensorFlow and PyTorch | [`code_1_15.py`](code_1_15.py) |
+| 1.16 | The network built in Keras | [`code_1_16.py`](code_1_16.py) |
+| 1.17 | The same network built in PyTorch | [`code_1_17.py`](code_1_17.py) |
+| 1.18 | A training loop for a straight line, written by hand | [`code_1_18.py`](code_1_18.py) |
+| 1.19 | Training the gauge network with Keras | [`code_1_19.py`](code_1_19.py) |
+| 1.20 | Training the same network with a PyTorch loop | [`code_1_20.py`](code_1_20.py) |
+| 1.21 | A bigger network and its loss curves | [`code_1_21.py`](code_1_21.py) |
+| 1.22 | Loading the Keras network and using it | [`code_1_22.py`](code_1_22.py) |
+| 1.23 | Loading the PyTorch weights and using them | [`code_1_23.py`](code_1_23.py) |
+| 1.24 | A warning list for the warden, written to a file | [`code_1_24.py`](code_1_24.py) |
 
-### What you will do
+## Other files
 
-1. **Sense.** The sensor is the gauge.
-2. **Reason.** Reason is where something must be guessed, so this is where AI would sit.
-3. **Act.** Act changes something in the world.
-4. **Learn, and close the loop.** After each day, the system checks what really happened.
-5. **Find the person.** Unit 1 says: four parts, and a person somewhere.
-6. **Break one layer.** Unit 1 says a wrong sensor fools a perfect model.
+Keep these in the same folder as the programs.
 
-### Try it yourself
-
-| # | Task | What you do |
-|---|---|---|
-| 1 | **Change what the system learns** | Make a miss count less: lower the limit by 1 instead of 2 after a missed flood. |
-| 2 | **Evaluate, not admire** | Answer the unit's five questions about the system you built, one line each. |
-
-Open a hint in the notebook only when you are stuck. Your teacher has the answers.
-
-## Common mistakes
-
-<details>
-<summary><code>NameError: name &#x27;limit&#x27; is not defined</code></summary>
-
-Run the cells in order. Step 4 makes `limit`, and later steps use it.
-
-</details>
-
-<details>
-<summary>The numbers change each time you run Step 4 again</summary>
-
-Step 4 starts from a limit of 35 each time, so it should not. If you changed `limit` by hand in another cell, run the notebook again from the top.
-
-</details>
-
-<details>
-<summary><code>FileNotFoundError: nullah_gauge.csv</code></summary>
-
-Run the first cell in Colab, or keep the data file beside the notebook.
-
-</details>
-
+| File |
+|---|
+| [`gauge.py`](gauge.py) |
+| [`loss_curve.png`](loss_curve.png) |
+| [`nullah_gauge.csv`](nullah_gauge.csv) |
 
 ---
 

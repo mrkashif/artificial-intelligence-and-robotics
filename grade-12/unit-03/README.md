@@ -1,88 +1,63 @@
 <p align="center">
-  <img src="../../assets/banners/grade-12-unit-03.svg" alt="Grade XII, Unit 3: AI for Humanity" width="100%">
+  <img src="../../assets/banners/grade-12-unit-03.svg" alt="Grade XII, Unit 3: Robots for Extreme Environments" width="100%">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Grade-XII-0B1F3A?style=flat-square" alt="Grade XII">
   <img src="https://img.shields.io/badge/Unit-3-0B1F3A?style=flat-square" alt="Unit 3">
-  <img src="https://img.shields.io/badge/Area%20B-Practical%20Applications-16A34A?style=flat-square" alt="Area B Practical Applications">
-  <img src="https://img.shields.io/badge/Pages-27%20to%2040-0E7C7B?style=flat-square" alt="Pages 27 to 40">
-  <img src="https://img.shields.io/badge/Programs-1-7C3AED?style=flat-square" alt="Programs 1">
-  <a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-03/unit-03.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+  <img src="https://img.shields.io/badge/Area%20E-Robotic%20Components-DC2626?style=flat-square" alt="Area E Robotic Components">
+  <img src="https://img.shields.io/badge/Programs-11-7C3AED?style=flat-square" alt="Programs 11">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
 <p align="center"><b>Author:</b> Muhammad Kashif, MS CS, PhD AI (In Progress)</p>
 
 ---
 
-## About this unit
+# Unit 3: Robots for Extreme Environments
 
-AI for forecasting and early warning, assistive devices and research. One program moves the warning limit on the nullah gauge data and counts what changes.
+## Learning outcomes
 
-## Files in this folder
+- [SLO: AI-12-E-01] Explain the components of robots for extreme environments.
+- [SLO: AI-12-E-02] Discuss robot movement in harsh conditions.
+- [SLO: AI-12-E-03] Analyze the ability of robots to explore inaccessible areas.
+- [SLO: AI-12-E-04] Illustrate AI-driven autonomy in robotic systems
+- [SLO: AI-12-E-05] Evaluate robots' role in disaster response.
+- [SLO: AI-12-E-06] Evaluate ML's role in improving robotic intelligence.
 
-| File | What it is | How to use it |
-|---|---|---|
-| [`unit-03.ipynb`](unit-03.ipynb) | Notebook with every program in book order, and the output the book prints under each one | Press **Open in Colab** above, or open it in Jupyter |
-| [`unit-03.py`](unit-03.py) | The same programs as one plain Python file, with the book's output as comments | Open it in Thonny or IDLE and press Run |
-| [`practice-03.ipynb`](practice-03.ipynb) | Practice challenges with hints, built on this unit's programs | Use the green practice button in the Practice section below, or open it in Jupyter |
-| [`nullah_gauge.csv`](nullah_gauge.csv) | Data the programs open by name | Keep it in the same folder as the program |
-| [`nullah_season3.csv`](nullah_season3.csv) | New data for the practice notebook, not in the book | Keep it in the same folder as the notebook |
+## How to run
 
-> [!IMPORTANT]
-> Run the programs in order, from top to bottom. Later programs use what earlier ones made.
+1. Download the program file you want from the table below.
+2. Download the files listed under "Other files" into the same folder.
+3. Install the packages these programs use, once. In Thonny, open Tools, then Manage packages, and install: `pandas`, `scikit-learn`.
+4. Open the program in Thonny.
+5. Press F5 to run it.
+
+To see every program of the unit in one place, open [`unit-03.ipynb`](unit-03.ipynb) in Jupyter.
 
 ## Programs in this unit
 
-| # | Page | Section | Starts with | Libraries it brings in | Output in the book |
-|---|---|---|---|---|---|
-| 1 | 31 | Moving the Limit | <code>import pandas as pd</code> | `pandas` | <img src="https://img.shields.io/badge/printed-2EA44F?style=flat-square" alt="printed"> |
+| Code | Title | File |
+|---|---|---|
+| 3.1 | The pressure on a robot at six depths | [`code_3_1.py`](code_3_1.py) |
+| 3.2 | Ground pressure on wheels and on tracks | [`code_3_2.py`](code_3_2.py) |
+| 3.3 | Will each robot sink in wet sand? | [`code_3_3.py`](code_3_3.py) |
+| 3.4 | The one-way signal delay for four places | [`code_3_4.py`](code_3_4.py) |
+| 3.5 | The rover's decision function, tested on five cases | [`code_3_5.py`](code_3_5.py) |
+| 3.6 | Replaying a rover's drive log and counting its actions | [`code_3_6.py`](code_3_6.py) |
+| 3.7 | An automatic test of the decision function, with one planted bug | [`code_3_7.py`](code_3_7.py) |
+| 3.8 | Checking the cost and the signal of a route through the heap | [`code_3_8.py`](code_3_8.py) |
+| 3.9 | Checking that a search path covers every square | [`code_3_9.py`](code_3_9.py) |
+| 3.10 | A nearest-neighbour terrain classifier, tested on six new squares | [`code_3_10.py`](code_3_10.py) |
+| 3.11 | A decision tree that chooses which camera frames to send | [`code_3_11.py`](code_3_11.py) |
 
-## Data files
+## Other files
 
-| File | Kind | Size | Contents | Opened on page |
-|---|---|---|---|---|
-| [`nullah_gauge.csv`](nullah_gauge.csv) | Table, 184 rows | 3 KB | `season`, `day`, `rain_mm`, `upstream_rain_mm`, `level_cm`, `road_closed` | 31 |
-| [`nullah_season3.csv`](nullah_season3.csv) | Table, 92 rows | 2 KB | `season`, `day`, `rain_mm`, `upstream_rain_mm`, `level_cm`, `road_closed` | Practice notebook |
+Keep these in the same folder as the programs.
 
-The data in this book is made up for teaching. It is shaped like the real thing, but it is not real readings.
-
-
-## Practice
-
-<a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-03/practice-03.ipynb"><img src="https://img.shields.io/badge/Open%20the%20practice%20notebook%20in%20Colab-16A34A?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open the practice notebook in Colab"></a>
-
-Short challenges built on this unit's programs. Run the setup cell first: it rebuilds what the book's programs made. Open a hint only when you are stuck. Your teacher has the answers.
-
-| # | Type | Challenge | What you do |
-|---|---|---|---|
-| 1 | <img src="https://img.shields.io/badge/%F0%9F%94%AE%20Predict-2563EB?style=flat-square" alt="🔮 Predict"> | **A limit between the book's** | The book tried limits of 35, 25 and 15 mm. Before you run the cell, write down whether a limit of 20 mm will catch more floods than 25 mm, and whether it will raise more false alarms. |
-| 2 | <img src="https://img.shields.io/badge/%F0%9F%94%A7%20Change-7C3AED?style=flat-square" alt="🔧 Change"> | **The highest limit that misses nothing** | At 15 mm the book's rule missed no floods, but it raised 25 false alarms. |
-| 3 | <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Extend-16A34A?style=flat-square" alt="🚀 Extend"> | **Putting a price on mistakes** | Suppose a missed flood is ten times worse than a false alarm. |
-| 4 | <img src="https://img.shields.io/badge/%F0%9F%86%95%20New%20data-EA580C?style=flat-square" alt="🆕 New data"> | **A third monsoon** | `nullah_season3.csv` is a monsoon the book never showed. |
-
-## Common mistakes
-
-<details>
-<summary><code>FileNotFoundError: nullah_gauge.csv</code></summary>
-
-The data file must sit in the same folder as the program. In Colab, run the first cell, which fetches it.
-
-</details>
-
-<details>
-<summary><code>~</code> gives strange numbers</summary>
-
-Use `~` only on a True/False column, such as `~flood`. On a number column it flips the bits instead.
-
-</details>
-
-<details>
-<summary><code>and</code> or <code>or</code> gives "truth value of a Series is ambiguous"</summary>
-
-With pandas columns use `&` and `|`, and put each comparison in brackets.
-
-</details>
-
+| File |
+|---|
+| [`margalla_frames.csv`](margalla_frames.csv) |
 
 ---
 

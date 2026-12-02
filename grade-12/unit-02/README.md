@@ -1,77 +1,98 @@
 <p align="center">
-  <img src="../../assets/banners/grade-12-unit-02.svg" alt="Grade XII, Unit 2: Safety, Alignment and the Next Decade" width="100%">
+  <img src="../../assets/banners/grade-12-unit-02.svg" alt="Grade XII, Unit 2: Computer Vision, Data Science, Language AI and Agents" width="100%">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Grade-XII-0B1F3A?style=flat-square" alt="Grade XII">
   <img src="https://img.shields.io/badge/Unit-2-0B1F3A?style=flat-square" alt="Unit 2">
-  <img src="https://img.shields.io/badge/Area%20A-Fundamentals%20of%20AI%20and%20Robotics-2563EB?style=flat-square" alt="Area A Fundamentals of AI and Robotics">
-  <img src="https://img.shields.io/badge/Pages-17%20to%2026-0E7C7B?style=flat-square" alt="Pages 17 to 26">
-  <img src="https://img.shields.io/badge/Explore-beyond%20the%20book-0D9488?style=flat-square" alt="Explore beyond the book">
+  <img src="https://img.shields.io/badge/Area%20D-Machine%20Learning%20and%20AI%20Algorithms-EA580C?style=flat-square" alt="Area D Machine Learning and AI Algorithms">
+  <img src="https://img.shields.io/badge/Programs-30-7C3AED?style=flat-square" alt="Programs 30">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
 <p align="center"><b>Author:</b> Muhammad Kashif, MS CS, PhD AI (In Progress)</p>
 
 ---
 
-## About this unit
+# Unit 2: Computer Vision, Data Science, Language AI and Agents
 
-What it means for AI to be safe and to do what people intend, and what the next ten years may bring.
+## Learning outcomes
 
-> [!NOTE]
-> The book has no programs in this unit. The **Explore** notebook below turns the unit's main ideas into code you can run. It goes beyond the book, it is optional, and it uses only what you met in Grades XI and XII.
+- [SLO: AI-12-D-01] Analyze differences between computer vision and human vision (e.g. Open CV etc).
+- [SLO: AI-12-D-02] Analyze the role of Data Science in AI and Robotics.
+- [SLO: AI-12-D-03] Apply data analysis through Python (e.g. Pandas, Numpy, Matplotib, seaborn etc).
+- [SLO: AI-12-D-04] Explain NLP, LLMs, and Agentic AI.
+- [SLO: AI-12-D-05] Acknowledge applications of NLP, LLMs, and Agentic AI.
+- [SLO: AI-12-D-06] Analyze the role of Agentic AI in intelligent systems.
+- [SLO: AI-12-D-07] Design and develop a chatbot using machine learning models (e.g. nltk etc.).
 
-## Explore: beyond the book
+## How to run
 
-<a href="https://colab.research.google.com/github/mrkashif/artificial-intelligence-and-robotics/blob/main/grade-12/unit-02/explore-02.ipynb"><img src="https://img.shields.io/badge/Open%20the%20Explore%20notebook%20in%20Colab-0D9488?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open the Explore notebook in Colab"></a>
+1. Download the program file you want from the table below.
+2. Download the files listed under "Other files" into the same folder.
+3. Install the packages these programs use, once. In Thonny, open Tools, then Manage packages, and install: `matplotlib`, `nltk`, `numpy`, `opencv-python`, `pandas`, `scikit-learn`, `seaborn`.
+4. Open the program in Thonny.
+5. Press F5 to run it.
 
-See the gap between what a machine is told and what its makers meant, then build the unit's fail-safe gate for the nullah crossing, test it on its hardest cases, and give a person a stop button.
+To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ipynb) in Jupyter.
 
-| File | What it is | How to use it |
+## Programs in this unit
+
+| Code | Title | File |
 |---|---|---|
-| [`explore-02.ipynb`](explore-02.ipynb) | A guided walk-through: every step is working code with a short explanation, then tasks to try | Press the button above, or open it in Jupyter, and run the cells in order |
-| [`nullah_gauge.csv`](nullah_gauge.csv) | The gauge data from Units 3 to 6 | Keep it in the same folder as the notebook |
+| 2.1 | Load a camera-trap frame and make it grey | [`code_2_1.py`](code_2_1.py) |
+| 2.2 | A threshold of 100 on the whole frame | [`code_2_2.py`](code_2_2.py) |
+| 2.3 | Kernel K worked on nine pixels with NumPy | [`code_2_3.py`](code_2_3.py) |
+| 2.4 | Kernel K on every pixel with cv2.filter2D() | [`code_2_4.py`](code_2_4.py) |
+| 2.5 | Find the edges of the leopard with cv2.Canny() | [`code_2_5.py`](code_2_5.py) |
+| 2.6 | Test the bright-pixel rule on all 600 frames | [`code_2_6.py`](code_2_6.py) |
+| 2.7 | Load and check the frames log | [`code_2_7.py`](code_2_7.py) |
+| 2.8 | Count the animal frames for each hour | [`code_2_8.py`](code_2_8.py) |
+| 2.9 | Load the air file and find the mean and the median | [`code_2_9.py`](code_2_9.py) |
+| 2.10 | The mean AQI of each month | [`code_2_10.py`](code_2_10.py) |
+| 2.11 | Count days with NumPy | [`code_2_11.py`](code_2_11.py) |
+| 2.12 | A line chart of the whole winter | [`code_2_12.py`](code_2_12.py) |
+| 2.13 | Compare calm and windy days with a box plot | [`code_2_13.py`](code_2_13.py) |
+| 2.14 | Split a notice into tokens | [`code_2_14.py`](code_2_14.py) |
+| 2.15 | A bag of words with and without stop words | [`code_2_15.py`](code_2_15.py) |
+| 2.16 | A next-word counter that writes a sentence | [`code_2_16.py`](code_2_16.py) |
+| 2.17 | A next-word counter with a memory of two words | [`code_2_17.py`](code_2_17.py) |
+| 2.18 | Score the mood of four reviews | [`code_2_18.py`](code_2_18.py) |
+| 2.19 | A mood scorer that understands not | [`code_2_19.py`](code_2_19.py) |
+| 2.20 | A timetable agent with a goal, a plan and a tool | [`code_2_20.py`](code_2_20.py) |
+| 2.21 | An agent that drafts a lab booking and asks a person | [`code_2_21.py`](code_2_21.py) |
+| 2.22 | The module rulebot.py, a rule-based chatbot class | [`code_2_22.py`](code_2_22.py) |
+| 2.23 | The module cleanwords.py, which cleans a question into tokens | [`code_2_23.py`](code_2_23.py) |
+| 2.24 | Turn the FAQ into a table of word counts | [`code_2_24.py`](code_2_24.py) |
+| 2.25 | The module learnbot.py, a chatbot that learns its intents | [`code_2_25.py`](code_2_25.py) |
+| 2.26 | Look at the learned guesses | [`code_2_26.py`](code_2_26.py) |
+| 2.27 | Score the two bots on new questions | [`code_2_27.py`](code_2_27.py) |
+| 2.28 | Try four thresholds | [`code_2_28.py`](code_2_28.py) |
+| 2.29 | The completion gate for the College Helper | [`code_2_29.py`](code_2_29.py) |
+| 2.30 | An agent that uses the timetable as a tool | [`code_2_30.py`](code_2_30.py) |
 
-### What you will do
+## Other files
 
-1. **Told, not meant.** A feed has eight videos to choose from.
-2. **A better objective, checked.** The unit asks you to rewrite an objective so it comes closer to what was meant, and to say how you would check it.
-3. **A gate that fails safe.** At the crossing, a gauge measures the water.
-4. **A stormy season with a dying gauge.** Now run both gates through season 2.
-5. **Test it on the hardest cases.** Testing means trying the system, before anyone uses it, on the cases where it is most likely to fail.
-6. **Oversight: a person who can stop it.** Oversight means a named person watches the system and can stop it.
+Keep these in the same folder as the programs.
 
-### Try it yourself
-
-| # | Task | What you do |
-|---|---|---|
-| 1 | **The Breaker's fourth failure** | In the unit's lab, the Breaker invents a failure the design has not met. |
-| 2 | **Rewrite another objective** | A quiz app is told: "make the number of questions answered as high as possible." Its makers meant: "help students learn." Write the feed's `top3` idea for quizzes: each quiz below has questions answered and a learning score. |
-
-Open a hint in the notebook only when you are stuck. Your teacher has the answers.
-
-## Common mistakes
-
-<details>
-<summary><code>AssertionError</code> in Step 5</summary>
-
-One test failed. The message tells you which reading and what the gate gave. Fix the gate, not the test, unless the test itself is wrong.
-
-</details>
-
-<details>
-<summary>Step 4 gives different numbers on another computer</summary>
-
-It should not: `random.seed(9)` picks the same silent days every time. Check that you ran Step 3 first.
-
-</details>
-
-<details>
-<summary><code>TypeError: &#x27;&gt;=&#x27; not supported between NoneType and int</code></summary>
-
-Check for `None` before comparing the reading with a number.
-
-</details>
-
+| File |
+|---|
+| [`aqi_winter.csv`](aqi_winter.csv) |
+| [`arm_log.csv`](arm_log.csv) |
+| [`calm_days.png`](calm_days.png) |
+| [`chat_eval.csv`](chat_eval.csv) |
+| [`chat_offtopic.csv`](chat_offtopic.csv) |
+| [`cleanwords.py`](cleanwords.py) |
+| [`edges0.png`](edges0.png) |
+| [`frame0.png`](frame0.png) |
+| [`frames_by_hour.png`](frames_by_hour.png) |
+| [`learnbot.py`](learnbot.py) |
+| [`margalla_frames.csv`](margalla_frames.csv) |
+| [`margalla_grids.npz`](margalla_grids.npz) |
+| [`mask0.png`](mask0.png) |
+| [`rulebot.py`](rulebot.py) |
+| [`school_faq.csv`](school_faq.csv) |
+| [`winter_air.png`](winter_air.png) |
 
 ---
 
