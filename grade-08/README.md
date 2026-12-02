@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Grade-VIII-14B8A6?style=flat-square" alt="Grade VIII">
   <img src="https://img.shields.io/badge/Units-9-0E7C7B?style=flat-square" alt="Units 9">
-  <img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="code coming soon">
+  <img src="https://img.shields.io/badge/Programs-53-7C3AED?style=flat-square" alt="Programs 53">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -15,22 +15,21 @@
 
 ## About this book
 
-Students learn to tell real machine learning apart from ordinary automation, then tour the main kinds of AI model. They follow robots that find their way around, robots that work in public places, and the step from smart sensors to full autonomy. In Python they work with collections of data and with text. The book ends on AI's place in society.
+This book has 9 units, from AI and ML: Drawing the Line to AI & My Society. 9 of them have programs, 53 in all, and each one is here.
 
-> [!NOTE]
-> The programs for this book are being added unit by unit. Each unit will get its own folder here, with a notebook, a plain Python file and its data.
+## Units
 
-## Units in this book
-
-1. AI and ML: Drawing the Line
-2. The Model Zoo
-3. Learning Machines in Action
-4. Robots that Navigate
-5. Robots in Public
-6. Smart Senses to Autonomy
-7. Python Collections
-8. Strings & Text
-9. AI & My Society
+| Unit | Title | Programs |
+|---|---|---|
+| 1 | [AI and ML: Drawing the Line](unit-01/#readme) | 3 |
+| 2 | [The Model Zoo](unit-02/#readme) | 1 |
+| 3 | [Learning Machines in Action](unit-03/#readme) | 4 |
+| 4 | [Robots that Navigate](unit-04/#readme) | 1 |
+| 5 | [Robots in Public](unit-05/#readme) | 2 |
+| 6 | [Smart Senses to Autonomy](unit-06/#readme) | 1 |
+| 7 | [Python Collections](unit-07/#readme) | 20 |
+| 8 | [Strings and Text](unit-08/#readme) | 20 |
+| 9 | [AI & My Society](unit-09/#readme) | 1 |
 
 ---
 
