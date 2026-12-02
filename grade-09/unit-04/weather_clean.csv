@@ -1,0 +1,10 @@
+date,city,max_temp_c,rain_mm,note
+2026-06-15,Quetta,38.0,0,clear
+2026-06-16,Quetta,39.0,0,clear
+2026-06-17,Quetta,41.0,0,"windy, dusty"
+2026-06-19,Quetta,45.0,0,clear
+2026-06-20,Quetta,40.0,2,light rain
+2026-06-15,Hyderabad,42.0,0,humid
+2026-06-16,Hyderabad,43.0,0.4,"cloudy, humid"
+2026-06-17,Hyderabad,44.0,0,humid
+2026-06-18,Hyderabad,41.0,1.2,rain in the evening
