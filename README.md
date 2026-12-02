@@ -6,7 +6,6 @@
   <img src="https://img.shields.io/badge/Grades-VI%20to%20XII-0E7C7B?style=flat-square" alt="Grades VI to XII">
   <img src="https://img.shields.io/badge/Curriculum-NCP%202026-0B1F3A?style=flat-square" alt="National Curriculum of Pakistan 2026">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/Run%20in-Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Run in Google Colab">
 </p>
 
 <p align="center"><b>Author:</b> Muhammad Kashif, MS CS, PhD AI (In Progress)</p>
@@ -40,22 +39,18 @@ Every book covers the six areas of the curriculum:
 | <img src="https://img.shields.io/badge/IX-0D9488?style=for-the-badge" alt="IX"> | Functions and modules; collecting, cleaning and charting real data | `csv`, `statistics`, `matplotlib`, `seaborn` |
 | <img src="https://img.shields.io/badge/X-0F766E?style=for-the-badge" alt="X"> | Pandas and NumPy; machine learning for prediction, classification and clustering | `pandas`, `numpy`, `scikit-learn` |
 | <img src="https://img.shields.io/badge/XI-115E59?style=for-the-badge" alt="XI"> | Object-oriented programming, neural networks and model evaluation | `pandas`, `numpy`, `scikit-learn` |
-| <img src="https://img.shields.io/badge/XII-0B1F3A?style=for-the-badge" alt="XII"> | scikit-learn, TensorFlow and Keras, computer vision, language AI and agents | `scikit-learn`, `tensorflow`, `keras`, `opencv`, `nltk`, `scipy` |
+| <img src="https://img.shields.io/badge/XII-0B1F3A?style=for-the-badge" alt="XII"> | scikit-learn, TensorFlow, Keras and PyTorch, computer vision, language AI and agents | `scikit-learn`, `tensorflow`, `keras`, `torch`, `opencv`, `nltk`, `scipy` |
 
 ---
 
 ## How to use this repository
 
-Scan the QR code in a unit of the book and you land on that unit's folder here.
+1. Scan the QR code on the first page of a unit in the book, or open the grade folder below.
+2. Open the unit folder.
+3. Download the program file you want, and any data file the unit page lists with it. Open the program in Thonny.
+4. Press F5 to run it.
 
-Inside each unit folder you will find:
-
-- **A notebook.** Open it in your browser with the **Open in Colab** button. You don't need to install anything.
-- **A plain Python file** with the same programs, for Thonny or IDLE on a school computer.
-- **The data files** the programs open, ready to use.
-- **A page** listing every program with the book page it comes from.
-
-Every program here has been run, and its output matches the book exactly.
+Every program here was run before the book was printed, and the output in the book comes from those runs. Some units in the upper grades need extra Python packages. The unit page lists which ones, and how to install them in Thonny.
 
 ---
 
@@ -63,156 +58,128 @@ Every program here has been run, and its output matches the book exactly.
 
 ### Grade VI
 
-**[Artificial Intelligence and Robotics, Grade VI](grade-06/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade VI](grade-06/#readme)** <br><img src="https://img.shields.io/badge/programs-26-7C3AED?style=flat-square" alt="26 programs">
 
-Students meet AI in the places they already know: the bazaar, the phone, the cricket score and the weather forecast. They learn how a machine learns from examples, take a robot apart on paper, and see AI at work on farms, in factories, hospitals and shops. In the last two programming units they write their first Python programs, from a name card to a bill calculator. The book closes on how to use AI responsibly.
+Students meet AI in the places they already know: the bazaar, the phone, the cricket score and the weather forecast. They learn how a machine learns from examples, take a robot apart on paper, and see AI at work on farms, in factories, hospitals and shops. In the last two programming units they write their first Python programs, from a name card to a bill calculator.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. Meet the Thinking Machines
-2. AI All Around Us
-3. From Stories to Circuits: The AI Journey
-4. How Machines Learn
-5. Robot Anatomy
-6. AI at Work I: Farms, Factories & Roads
-7. AI at Work II: Hospitals, Schools, Homes & Shops
-8. Hello, Python!
-9. Python in Action
-10. The Responsible Innovator
+1. [Meet the Thinking Machines](grade-06/unit-01/#readme)
+2. [AI All Around Us](grade-06/unit-02/#readme)
+3. [The Story of AI](grade-06/unit-03/#readme)
+4. [How Machines Learn](grade-06/unit-04/#readme)
+5. [Robot Parts and Sensors](grade-06/unit-05/#readme)
+6. [AI and Robots at Work](grade-06/unit-06/#readme)
+7. [Hello, Python!](grade-06/unit-07/#readme) (12 programs)
+8. [Python in Action](grade-06/unit-08/#readme) (14 programs)
 
 </details>
 
 ### Grade VII
 
-**[Artificial Intelligence and Robotics, Grade VII](grade-07/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade VII](grade-07/#readme)** <br><img src="https://img.shields.io/badge/programs-35-7C3AED?style=flat-square" alt="35 programs">
 
-Students look inside the AI machine: data in, processing, a model, and a decision out. They draw flowcharts, train sorting machines and test how accurate they are. They study how robots sense the world and stay powered. In Python they teach programs to decide and to repeat. The last unit is about the information world: news feeds, deepfakes and how to check what you see.
+Students look inside the AI machine: data in, processing, a model, and a decision out. They draw flowcharts, train sorting machines and test how accurate they are. They study how robots sense the world and stay powered. In Python they teach programs to decide and to repeat.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. Inside the AI Machine
-2. Algorithms & Decisions
-3. How AI Learns to Sort the World
-4. Robots at Your Service
-5. Robots on Duty: Sensing & Staying Powered
-6. Robot Bodies
-7. Python Decides
-8. Python Repeats
-9. My Information World
+1. [Inside the AI Machine](grade-07/unit-01/#readme)
+2. [Algorithms & Decisions](grade-07/unit-02/#readme)
+3. [How AI Learns to Sort the World](grade-07/unit-03/#readme) (3 programs)
+4. [Robots at Your Service](grade-07/unit-04/#readme)
+5. [Robots on Duty: Sensing & Staying Powered](grade-07/unit-05/#readme) (1 program)
+6. [Robot Bodies](grade-07/unit-06/#readme) (1 program)
+7. [Python Decides](grade-07/unit-07/#readme) (14 programs)
+8. [Python Repeats](grade-07/unit-08/#readme) (16 programs)
 
 </details>
 
 ### Grade VIII
 
-**[Artificial Intelligence and Robotics, Grade VIII](grade-08/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade VIII](grade-08/#readme)** <br><img src="https://img.shields.io/badge/programs-53-7C3AED?style=flat-square" alt="53 programs">
 
 Students learn to tell real machine learning apart from ordinary automation, then tour the main kinds of AI model. They follow robots that find their way around, robots that work in public places, and the step from smart sensors to full autonomy. In Python they work with collections of data and with text. The book ends on AI's place in society.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. AI and ML: Drawing the Line
-2. The Model Zoo
-3. Learning Machines in Action
-4. Robots that Navigate
-5. Robots in Public
-6. Smart Senses to Autonomy
-7. Python Collections
-8. Strings & Text
-9. AI & My Society
+1. [AI and ML: Drawing the Line](grade-08/unit-01/#readme) (3 programs)
+2. [The Model Zoo](grade-08/unit-02/#readme) (1 program)
+3. [Learning Machines in Action](grade-08/unit-03/#readme) (4 programs)
+4. [Robots that Navigate](grade-08/unit-04/#readme) (1 program)
+5. [Robots in Public](grade-08/unit-05/#readme) (2 programs)
+6. [Smart Senses to Autonomy](grade-08/unit-06/#readme) (1 program)
+7. [Python Collections](grade-08/unit-07/#readme) (20 programs)
+8. [Strings and Text](grade-08/unit-08/#readme) (20 programs)
+9. [AI & My Society](grade-08/unit-09/#readme) (1 program)
 
 </details>
 
 ### Grade IX
 
-**[Artificial Intelligence and Robotics, Grade IX](grade-09/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade IX](grade-09/#readme)** <br><img src="https://img.shields.io/badge/programs-52-7C3AED?style=flat-square" alt="52 programs">
 
-Students study the sense, think and act loop at the heart of every robot, and how AI reads the world through cameras and microphones. Two units follow AI into the smart home: comfort, learning and security. In Python they write functions and modules, then collect, clean and chart real data. The book closes on the laws of robotics, ethics and the first look at careers.
+Students study the sense, think and act loop at the heart of every robot, and how AI reads the world through cameras and microphones. One unit follows AI into the smart home: comfort, learning and security. In Python they write functions and modules, then collect, clean and chart real data. The book closes on the laws of robotics, ethics and the first look at careers.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. Sense, Think, Act
-2. AI Reads the World
-3. Smart Homes I: Living with AI
-4. Smart Homes II: Learning, Security, Future
-5. Functions and Modules
-6. Programs with Purpose
-7. Data: Collect, Clean, Prepare
-8. Exploring Data
-9. The Laws of Robotics
-10. Ethics and Careers Foundations
+1. [Sense, Think, Act: AI and Autonomous Robots](grade-09/unit-01/#readme) (6 programs)
+2. [Smart Homes](grade-09/unit-02/#readme) (3 programs)
+3. [Python: Functions, Modules and Programs](grade-09/unit-03/#readme) (23 programs)
+4. [Data: Collect, Clean and Explore](grade-09/unit-04/#readme) (17 programs)
+5. [The Laws of Robotics](grade-09/unit-05/#readme) (2 programs)
+6. [Ethics and Careers](grade-09/unit-06/#readme) (1 program)
 
 </details>
 
 ### Grade X
 
-**[Artificial Intelligence and Robotics, Grade X](grade-10/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade X](grade-10/#readme)** <br><img src="https://img.shields.io/badge/programs-61-7C3AED?style=flat-square" alt="61 programs">
 
-Students learn how modern AI is built and how it runs a smart city's streets, then design an AI tool of their own. With Pandas and NumPy they work with real datasets. They then meet the main families of machine learning: predicting numbers, sorting things into classes and finding groups. Robotics moves to joints, movement and soft robots, and the book ends on the law, rights and career paths.
+With Pandas and NumPy, students work with real datasets. They then meet the main families of machine learning: predicting numbers, sorting things into classes and finding groups. Robotics moves to joints, movement and soft robots.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. How Modern AI Is Built
-2. Streets that Think
-3. My AI Toolkit & My Design
-4. Data in Python I: Pandas & Plots
-5. Data in Python II: NumPy
-6. Two Ways to Learn
-7. Predicting Numbers: Regression
-8. Sorting the World: Classification
-9. Finding Groups: Clustering
-10. Joints, Kinematics & Soft Robots
-11. Law, Rights & Pathways
+1. [Working with Data in Python: Pandas, Charts and NumPy](grade-10/unit-01/#readme) (30 programs)
+2. [Machine Learning Models: Regression, Classification and Clustering](grade-10/unit-02/#readme) (24 programs)
+3. [Robot Joints, Kinematics, Sensors and Soft Robots](grade-10/unit-03/#readme) (7 programs)
 
 </details>
 
 ### Grade XI
 
-**[Artificial Intelligence and Robotics, Grade XI](grade-11/#readme)** <br><img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="Code coming soon">
+**[Artificial Intelligence and Robotics, Grade XI](grade-11/#readme)** <br><img src="https://img.shields.io/badge/programs-56-7C3AED?style=flat-square" alt="56 programs">
 
 Students see AI at work in energy, smarter robots, Industry 4.0, health and farming. In Python they master the core language and object-oriented programming. They then compare classic machine learning with deep learning, build neural networks and learn to judge a model fairly. Robotics reaches swarms, vision and designs borrowed from nature. The book ends on real dilemmas, skills and pathways.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. AI Powers the World
-2. Smarter Robots
-3. Industry 4.0
-4. AI for Health & Harvest
-5. Core Python Mastery
-6. Object-Oriented Programming
-7. ML vs Deep Learning
-8. Neural Networks
-9. Evaluating Models
-10. Swarms, Vision & Bio-Design
-11. Dilemmas, Skills & Pathways
+1. [AI, Data and Smarter Robots](grade-11/unit-01/#readme) (1 program)
+2. [Python: Core Concepts and Object-Oriented Programming](grade-11/unit-02/#readme) (30 programs)
+3. [Machine Learning, Deep Learning and Neural Networks](grade-11/unit-03/#readme) (20 programs)
+4. [Advanced Robotics](grade-11/unit-04/#readme) (4 programs)
+5. [Ethics, Skills and Careers](grade-11/unit-05/#readme) (1 program)
 
 </details>
 
 ### Grade XII
 
-**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/code-available-2EA44F?style=flat-square" alt="Code available">
+**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/programs-70-7C3AED?style=flat-square" alt="70 programs">
 
-The final year brings everything together. Students design intelligent systems end to end, weigh safety and alignment, and build a capstone project for their own community. They practise classical machine learning with scikit-learn and deep learning with TensorFlow and Keras. They work with computer vision and data science, language AI and large language models, and build a chatbot that grows into an agent. Robotics goes to extreme places, and the book ends on governance and professional identity.
+The final year brings everything together. Students practise classical machine learning with scikit-learn and deep learning with TensorFlow, Keras and PyTorch. They work with computer vision and data science, language AI and large language models, and build a chatbot that grows into an agent. Robotics goes to extreme places, and the book ends on ethics, guidelines and careers.
 
 <details>
 <summary><b>Units in this book</b></summary>
 
-1. [Intelligent Systems End-to-End](grade-12/unit-01/#readme)
-2. [Safety, Alignment and the Next Decade](grade-12/unit-02/#readme)
-3. [AI for Humanity](grade-12/unit-03/#readme)
-4. [Capstone: Build for Your Community](grade-12/unit-04/#readme)
-5. [Classical ML in Practice](grade-12/unit-05/#readme)
-6. [Deep Learning Frameworks](grade-12/unit-06/#readme)
-7. [Vision and Data Science](grade-12/unit-07/#readme)
-8. [Language AI: NLP and LLMs](grade-12/unit-08/#readme)
-9. [Agentic AI and the Chatbot Build](grade-12/unit-09/#readme)
-10. [Extreme Robotics](grade-12/unit-10/#readme)
-11. [Governance and Professional Identity](grade-12/unit-11/#readme)
+1. [Machine Learning in Python: scikit-learn, TensorFlow and PyTorch](grade-12/unit-01/#readme) (24 programs)
+2. [Computer Vision, Data Science, Language AI and Agents](grade-12/unit-02/#readme) (30 programs)
+3. [Robots for Extreme Environments](grade-12/unit-03/#readme) (11 programs)
+4. [Ethics, Guidelines and Careers](grade-12/unit-04/#readme) (5 programs)
 
 </details>
 
