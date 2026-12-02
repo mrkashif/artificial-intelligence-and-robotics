@@ -1,0 +1,5 @@
+print("******************************")
+print("Name: Alizeh")
+print("Class: 6")
+print("Favourite subject: Science")
+print("******************************")

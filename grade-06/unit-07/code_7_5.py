@@ -1,0 +1,5 @@
+print("Days in 3 weeks:", 3 * 7)
+print("Players in 2 cricket teams:", 11 + 11)
+print("Minutes in 2 hours:", 2 * 60)
+print("Rupees left from 500 after spending 175:", 500 - 175)
+print("Samosas for each of 4 friends from 12:", 12 / 4)
