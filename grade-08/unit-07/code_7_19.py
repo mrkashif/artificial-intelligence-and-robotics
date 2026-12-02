@@ -9,5 +9,6 @@ for round_no in range(1, 11):
         error = marks[i] - guess
         w = w + learning_rate * error * hours[i]
         total_error = total_error + abs(error)
-    print("Round", round_no, "dial =", round(w, 2), "error =", round(total_error, 1))
+    print("Round", round_no, "dial =", round(w, 2),
+          "error =", round(total_error, 1))
 print("Prediction for 6 hours:", round(w * 6))

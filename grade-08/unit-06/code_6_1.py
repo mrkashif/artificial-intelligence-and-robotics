@@ -1,4 +1,3 @@
-print("== CARRIER DECISION ==")
 stop = input("Stop pressed? yes/no: ")
 person = int(input("Person in metres? "))
 obstacle = int(input("Obstacle in cm? "))

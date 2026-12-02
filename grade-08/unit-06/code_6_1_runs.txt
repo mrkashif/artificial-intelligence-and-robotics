@@ -1,5 +1,4 @@
 # Sample run (Code 6.1 output box)
-== CARRIER DECISION ==
 Stop pressed? yes/no: no
 Person in metres? 3
 Obstacle in cm? 500
@@ -8,7 +7,6 @@ Task set? yes/no: yes
 Row 4: Go to the charger.
 
 # Change It: person 1
-== CARRIER DECISION ==
 Stop pressed? yes/no: no
 Person in metres? 1
 Obstacle in cm? 500
@@ -16,7 +14,7 @@ Battery percent? 12
 Task set? yes/no: yes
 Row 2: Stop and wait.
 
-# Table 6.10 tests
+# Table 6.11 tests
 Test A (yes,5,500,80,yes): Row 1: Stop at once.
 Test B (no,1,500,80,yes): Row 2: Stop and wait.
 Test C (no,5,50,80,yes): Row 3: Plan a way round.
