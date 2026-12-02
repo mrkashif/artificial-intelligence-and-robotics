@@ -4,8 +4,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Grade-VII-2DD4BF?style=flat-square" alt="Grade VII">
-  <img src="https://img.shields.io/badge/Units-9-0E7C7B?style=flat-square" alt="Units 9">
-  <img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="code coming soon">
+  <img src="https://img.shields.io/badge/Units-8-0E7C7B?style=flat-square" alt="Units 8">
+  <img src="https://img.shields.io/badge/Programs-35-7C3AED?style=flat-square" alt="Programs 35">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -15,22 +15,20 @@
 
 ## About this book
 
-Students look inside the AI machine: data in, processing, a model, and a decision out. They draw flowcharts, train sorting machines and test how accurate they are. They study how robots sense the world and stay powered. In Python they teach programs to decide and to repeat. The last unit is about the information world: news feeds, deepfakes and how to check what you see.
+This book has 8 units, from Inside the AI Machine to Python Repeats. 5 of them have programs, 35 in all, and each one is here.
 
-> [!NOTE]
-> The programs for this book are being added unit by unit. Each unit will get its own folder here, with a notebook, a plain Python file and its data.
+## Units
 
-## Units in this book
-
-1. Inside the AI Machine
-2. Algorithms & Decisions
-3. How AI Learns to Sort the World
-4. Robots at Your Service
-5. Robots on Duty: Sensing & Staying Powered
-6. Robot Bodies
-7. Python Decides
-8. Python Repeats
-9. My Information World
+| Unit | Title | Programs |
+|---|---|---|
+| 1 | [Inside the AI Machine](unit-01/#readme) | None |
+| 2 | [Algorithms & Decisions](unit-02/#readme) | None |
+| 3 | [How AI Learns to Sort the World](unit-03/#readme) | 3 |
+| 4 | [Robots at Your Service](unit-04/#readme) | None |
+| 5 | [Robots on Duty: Sensing & Staying Powered](unit-05/#readme) | 1 |
+| 6 | [Robot Bodies](unit-06/#readme) | 1 |
+| 7 | [Python Decides](unit-07/#readme) | 14 |
+| 8 | [Python Repeats](unit-08/#readme) | 16 |
 
 ---
 
