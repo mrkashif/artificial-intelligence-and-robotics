@@ -1,0 +1,15 @@
+place,province,altitude_m,jan_temp_c,jul_temp_c,rain_mm
+Peshawar,KP,360,11,32,450
+Mardan,KP,300,10,32,560
+Nowshera,KP,290,11,33,450
+Kohat,KP,490,11,32,600
+Dera Ismail Khan,KP,170,12,34,290
+Tank,KP,270,12,34,300
+Abbottabad,KP,1260,6,25,1300
+Mingora,KP,960,6,27,1000
+Dir,KP,1400,3,25,1400
+Chitral,KP,1500,3,28,450
+Bahrain,KP,1400,1,23,900
+Kalam,KP,2000,-3,18,1000
+Malam Jabba,KP,2600,-4,16,1100
+Naran,KP,2400,-5,16,1200

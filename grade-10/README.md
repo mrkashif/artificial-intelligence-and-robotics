@@ -4,8 +4,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Grade-X-0F766E?style=flat-square" alt="Grade X">
-  <img src="https://img.shields.io/badge/Units-11-0E7C7B?style=flat-square" alt="Units 11">
-  <img src="https://img.shields.io/badge/code-coming%20soon-lightgrey?style=flat-square" alt="code coming soon">
+  <img src="https://img.shields.io/badge/Units-3-0E7C7B?style=flat-square" alt="Units 3">
+  <img src="https://img.shields.io/badge/Programs-61-7C3AED?style=flat-square" alt="Programs 61">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
 </p>
 
@@ -15,24 +15,15 @@
 
 ## About this book
 
-Students learn how modern AI is built and how it runs a smart city's streets, then design an AI tool of their own. With Pandas and NumPy they work with real datasets. They then meet the main families of machine learning: predicting numbers, sorting things into classes and finding groups. Robotics moves to joints, movement and soft robots, and the book ends on the law, rights and career paths.
+This book has 3 units, from Working with Data in Python: Pandas, Charts and NumPy to Robot Joints, Kinematics, Sensors and Soft Robots. 3 of them have programs, 61 in all, and each one is here.
 
-> [!NOTE]
-> The programs for this book are being added unit by unit. Each unit will get its own folder here, with a notebook, a plain Python file and its data.
+## Units
 
-## Units in this book
-
-1. How Modern AI Is Built
-2. Streets that Think
-3. My AI Toolkit & My Design
-4. Data in Python I: Pandas & Plots
-5. Data in Python II: NumPy
-6. Two Ways to Learn
-7. Predicting Numbers: Regression
-8. Sorting the World: Classification
-9. Finding Groups: Clustering
-10. Joints, Kinematics & Soft Robots
-11. Law, Rights & Pathways
+| Unit | Title | Programs |
+|---|---|---|
+| 1 | [Working with Data in Python: Pandas, Charts and NumPy](unit-01/#readme) | 30 |
+| 2 | [Machine Learning Models: Regression, Classification and Clustering](unit-02/#readme) | 24 |
+| 3 | [Robot Joints, Kinematics, Sensors and Soft Robots](unit-03/#readme) | 7 |
 
 ---
 
