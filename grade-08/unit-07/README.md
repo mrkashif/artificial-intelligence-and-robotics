@@ -41,7 +41,7 @@ To see every program of the unit in one place, open [`unit-07.ipynb`](unit-07.ip
 | 7.7 | Four methods that change a list | [`code_7_7.py`](code_7_7.py) |
 | 7.8 | A for loop that walks through a list | [`code_7_8.py`](code_7_8.py) |
 | 7.9 | Adding up a list and finding the average | [`code_7_9.py`](code_7_9.py) |
-| 7.10 | A condition inside a loop over a list of distance readings | [`code_7_10.py`](code_7_10.py) |
+| 7.10 | A condition inside a loop over distance readings | [`code_7_10.py`](code_7_10.py) |
 | 7.11 | Ready-made functions: sum, max, min, round and sorted | [`code_7_11.py`](code_7_11.py) |
 | 7.12 | Building a list of the marks that pass | [`code_7_12.py`](code_7_12.py) |
 | 7.13 | Reading a tuple, and then trying to change it | [`code_7_13.py`](code_7_13.py) |
