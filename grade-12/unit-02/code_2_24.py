@@ -22,4 +22,4 @@ for question, want in CASES:
         print("FAIL", question, "| wanted", want, "| got", got)
 print(passed, "of", len(CASES), "cases passed")
 if passed == len(CASES):
-    print("Gate passed: the bot may be shown to users.")
+    print("Gate passed: every case gave the wanted intent.")

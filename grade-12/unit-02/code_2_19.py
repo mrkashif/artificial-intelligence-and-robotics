@@ -1,6 +1,6 @@
 import pandas as pd
 
-faq = pd.read_csv("school_faq.csv")
+faq = pd.read_csv("college_faq.csv")
 ANSWERS = dict(zip(faq["intent"], faq["answer"]))
 SORRY = "I do not know that. Please ask at the office."
 RULES = {"timetable": "timetable", "library": "library",

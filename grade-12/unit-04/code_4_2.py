@@ -1,16 +1,13 @@
-# Code 4.2: Test the bias check on files with known answers
+# Code 4.2: Find survey rows that point to one or two people
 import pandas as pd
 
-def recall_gap(file_name):
-    data = pd.read_csv(file_name)
-    suitable = data[data["suitable"] == 1]
-    recall = suitable.groupby("school")["shortlisted"].mean()
-    return round(recall.max() - recall.min(), 2)
-
-files = ["camp_shortlist.csv", "camp_retest.csv", "camp_edge.csv"]
-for name in files:
-    gap = recall_gap(name)
-    if gap > 0.1:
-        print(name, "gap", gap, "Bias warning")
-    else:
-        print(name, "gap", gap, "Pass")
+survey = pd.read_csv("club_survey.csv")
+print("Rows:", len(survey))
+sizes = survey.groupby(["age", "sector", "section"]).size()
+small = sizes[sizes < 3]
+print("Groups smaller than 3:", len(small))
+print("Rows in those groups:", small.sum())
+smaller = survey.drop(columns=["sector"])
+sizes2 = smaller.groupby(["age", "section"]).size()
+print(sizes2)
+print("Smallest group now:", sizes2.min())

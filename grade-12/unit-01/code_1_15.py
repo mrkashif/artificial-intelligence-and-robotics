@@ -8,10 +8,10 @@ for epoch in range(1, 301):
     grad_w = 0
     grad_b = 0
     for i in range(5):
-        miss = (w * rain[i] + b) - level[i]
-        loss = loss + miss ** 2 / 5
-        grad_w = grad_w + 2 * miss * rain[i] / 5
-        grad_b = grad_b + 2 * miss / 5
+        error = (w * rain[i] + b) - level[i]
+        loss = loss + error ** 2 / 5
+        grad_w = grad_w + 2 * error * rain[i] / 5
+        grad_b = grad_b + 2 * error / 5
     w = w - rate * grad_w
     b = b - rate * grad_b
     if epoch in [1, 2, 10, 50, 300]:

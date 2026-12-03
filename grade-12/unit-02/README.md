@@ -55,13 +55,13 @@ To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ip
 | 2.13 | A bag of words with and without stop words | [`code_2_13.py`](code_2_13.py) |
 | 2.14 | A next-word counter that writes a sentence | [`code_2_14.py`](code_2_14.py) |
 | 2.15 | A next-word counter with a memory of two words | [`code_2_15.py`](code_2_15.py) |
-| 2.16 | A mood scorer that understands not | [`code_2_16.py`](code_2_16.py) |
+| 2.16 | A mood checker that understands not | [`code_2_16.py`](code_2_16.py) |
 | 2.17 | A timetable agent with a goal, a plan and a tool | [`code_2_17.py`](code_2_17.py) |
 | 2.18 | An agent that drafts a lab booking and asks a person | [`code_2_18.py`](code_2_18.py) |
 | 2.19 | The module rulebot.py, a rule-based chatbot class | [`code_2_19.py`](code_2_19.py) |
 | 2.20 | The module cleanwords.py, which cleans a question into tokens | [`code_2_20.py`](code_2_20.py) |
 | 2.21 | The module learnbot.py, a chatbot that learns its intents | [`code_2_21.py`](code_2_21.py) |
-| 2.22 | Score the two bots on new questions | [`code_2_22.py`](code_2_22.py) |
+| 2.22 | Test the two bots on new questions | [`code_2_22.py`](code_2_22.py) |
 | 2.23 | Try four thresholds | [`code_2_23.py`](code_2_23.py) |
 | 2.24 | The completion gate for the College Helper | [`code_2_24.py`](code_2_24.py) |
 
@@ -77,6 +77,7 @@ Keep these in the same folder as the programs.
 | [`chat_eval.csv`](chat_eval.csv) |
 | [`chat_offtopic.csv`](chat_offtopic.csv) |
 | [`cleanwords.py`](cleanwords.py) |
+| [`college_faq.csv`](college_faq.csv) |
 | [`edges0.png`](edges0.png) |
 | [`frame0.png`](frame0.png) |
 | [`frames_by_hour.png`](frames_by_hour.png) |
@@ -85,7 +86,6 @@ Keep these in the same folder as the programs.
 | [`margalla_grids.npz`](margalla_grids.npz) |
 | [`mask0.png`](mask0.png) |
 | [`rulebot.py`](rulebot.py) |
-| [`school_faq.csv`](school_faq.csv) |
 | [`winter_air.png`](winter_air.png) |
 
 ---

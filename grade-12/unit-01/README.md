@@ -38,8 +38,8 @@ To see every program of the unit in one place, open [`unit-01.ipynb`](unit-01.ip
 | 1.1 | Checking the libraries and loading the gauge log | [`code_1_1.py`](code_1_1.py) |
 | 1.2 | The line of best fit, worked out with a loop | [`code_1_2.py`](code_1_2.py) |
 | 1.3 | The same line with scikit-learn | [`code_1_3.py`](code_1_3.py) |
-| 1.4 | gauge.py, a module that loads and splits the gauge log | [`code_1_4.py`](code_1_4.py) |
-| 1.5 | Every model scored on season 2 | [`code_1_5.py`](code_1_5.py) |
+| 1.4 | gauge.py, a module that loads the gauge log and divides it by time | [`code_1_4.py`](code_1_4.py) |
+| 1.5 | Every model tested on season 2 | [`code_1_5.py`](code_1_5.py) |
 | 1.6 | The gauge tree, grown from season 1 | [`code_1_6.py`](code_1_6.py) |
 | 1.7 | Deeper trees and overfitting | [`code_1_7.py`](code_1_7.py) |
 | 1.8 | The confusion matrix, precision and recall on season 2 | [`code_1_8.py`](code_1_8.py) |

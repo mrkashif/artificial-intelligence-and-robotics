@@ -1,13 +1,9 @@
-# Code 4.3: Find survey rows that point to one or two people
+# Code 4.3: Find the share of the class that chose each role
 import pandas as pd
 
-survey = pd.read_csv("club_survey.csv")
-print("Rows:", len(survey))
-sizes = survey.groupby(["age", "sector", "section"]).size()
-small = sizes[sizes < 3]
-print("Groups smaller than 3:", len(small))
-print("Rows in those groups:", small.sum())
-smaller = survey.drop(columns=["sector"])
-sizes2 = smaller.groupby(["age", "section"]).size()
-print(sizes2)
-print("Smallest group now:", sizes2.min())
+choices = pd.read_csv("class_roles.csv")
+print("Students:", len(choices))
+counts = choices["role"].value_counts()
+shares = counts / len(choices)
+print(shares.round(2))
+print("Shares add up to:", round(shares.sum(), 2))

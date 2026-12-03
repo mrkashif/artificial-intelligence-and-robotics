@@ -169,7 +169,7 @@ Students see AI at work in energy, smarter robots, Industry 4.0, health and farm
 
 ### Grade XII
 
-**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/programs-60-7C3AED?style=flat-square" alt="60 programs">
+**[Artificial Intelligence and Robotics, Grade XII](grade-12/#readme)** <br><img src="https://img.shields.io/badge/programs-58-7C3AED?style=flat-square" alt="58 programs">
 
 The final year brings everything together. Students practise classical machine learning with scikit-learn and deep learning with TensorFlow, Keras and PyTorch. They work with computer vision and data science, language AI and large language models, and build a chatbot that grows into an agent. Robotics goes to extreme places, and the book ends on ethics, guidelines and careers.
 
@@ -179,7 +179,7 @@ The final year brings everything together. Students practise classical machine l
 1. [Machine Learning in Python: scikit-learn, TensorFlow and PyTorch](grade-12/unit-01/#readme) (20 programs)
 2. [Computer Vision, Data Science, Language AI and Agents](grade-12/unit-02/#readme) (24 programs)
 3. [Robots for Extreme Environments](grade-12/unit-03/#readme) (11 programs)
-4. [Ethics, Guidelines and Careers](grade-12/unit-04/#readme) (5 programs)
+4. [Ethics, Guidelines and Careers](grade-12/unit-04/#readme) (3 programs)
 
 </details>
 

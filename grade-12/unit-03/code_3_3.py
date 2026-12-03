@@ -7,6 +7,6 @@ robots = [["Rover A", 40, 800], ["Rover B", 40, 40], ["Scout", 12, 160],
 for name, mass, area in robots:
     pressure = ground_pressure(mass, area)
     if pressure > limit:
-        print(name, round(pressure, 3), "kg: it sinks")
+        print(name, round(pressure, 3), "kg per sq cm: it sinks")
     else:
-        print(name, round(pressure, 3), "kg: it is safe")
+        print(name, round(pressure, 3), "kg per sq cm: it is safe")
