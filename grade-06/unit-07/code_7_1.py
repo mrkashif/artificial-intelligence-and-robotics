@@ -1,1 +1,1 @@
-print("Assalam-o-Alaikum, Pakistan!")
+print("Hello, Pakistan!")
