@@ -37,8 +37,8 @@ To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ip
 
 | Code | Title | File |
 |---|---|---|
-| 2.1 | schedule.py, a module that learns the busy hours | [`code_2_1.py`](code_2_1.py) |
-| 2.2 | Learning Haani's geyser schedule with the module | [`code_2_2.py`](code_2_2.py) |
+| 2.1 | schedule.py, a module that learns busy hours | [`code_2_1.py`](code_2_1.py) |
+| 2.2 | Learning Haani's geyser schedule | [`code_2_2.py`](code_2_2.py) |
 
 ## Other files
 

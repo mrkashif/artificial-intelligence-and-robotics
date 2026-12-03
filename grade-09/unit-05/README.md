@@ -36,7 +36,7 @@ To see every program of the unit in one place, open [`unit-05.ipynb`](unit-05.ip
 
 | Code | Title | File |
 |---|---|---|
-| 5.1 | The safety rules of a mine robot, checked in priority order | [`code_5_1.py`](code_5_1.py) |
+| 5.1 | The mine robot's safety rules, in priority order | [`code_5_1.py`](code_5_1.py) |
 | 5.2 | A version of the ordered check with a bug | [`code_5_2.py`](code_5_2.py) |
 
 ---

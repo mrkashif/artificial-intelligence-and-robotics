@@ -36,10 +36,10 @@ To see every program of the unit in one place, open [`unit-01.ipynb`](unit-01.ip
 
 | Code | Title | File |
 |---|---|---|
-| 1.1 | The Sense-Think-Act loop for a roof tank, minute by minute | [`code_1_1.py`](code_1_1.py) |
+| 1.1 | The roof-tank loop, minute by minute | [`code_1_1.py`](code_1_1.py) |
 | 1.2 | A single neuron learns the pump rule | [`code_1_2.py`](code_1_2.py) |
-| 1.3 | How long the memory card lasts, with and without a check | [`code_1_3.py`](code_1_3.py) |
-| 1.4 | Checking a vaccine box record against a safe range | [`code_1_4.py`](code_1_4.py) |
+| 1.3 | How long the memory card lasts | [`code_1_3.py`](code_1_3.py) |
+| 1.4 | Checking a vaccine box record | [`code_1_4.py`](code_1_4.py) |
 
 ## Other files
 

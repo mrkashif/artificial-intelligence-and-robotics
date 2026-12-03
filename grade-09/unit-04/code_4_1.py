@@ -14,4 +14,4 @@ def ask_temp():
 
 date = ask_date()
 temp = ask_temp()
-print("Saved:", date, temp)
+print("Accepted:", date, temp)

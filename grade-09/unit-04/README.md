@@ -38,13 +38,13 @@ To see every program of the unit in one place, open [`unit-04.ipynb`](unit-04.ip
 | 4.1 | Recording one reading with checks | [`code_4_1.py`](code_4_1.py) |
 | 4.2 | Reading the file with csv.DictReader | [`code_4_2.py`](code_4_2.py) |
 | 4.3 | Writing a CSV file with csv.writer | [`code_4_3.py`](code_4_3.py) |
-| 4.4 | cleaning.py: one function for each group of problems | [`code_4_4.py`](code_4_4.py) |
-| 4.5 | The cleaning pipeline: from the raw file to a clean file and a log | [`code_4_5.py`](code_4_5.py) |
+| 4.4 | cleaning.py: one function per group of problems | [`code_4_4.py`](code_4_4.py) |
+| 4.5 | The cleaning pipeline, from raw file to clean file and log | [`code_4_5.py`](code_4_5.py) |
 | 4.6 | Grouping temperatures by town | [`code_4_6.py`](code_4_6.py) |
 | 4.7 | Mean, range and five-number summary for three towns | [`code_4_7.py`](code_4_7.py) |
 | 4.8 | Three towns on one labelled line chart | [`code_4_8.py`](code_4_8.py) |
-| 4.9 | A histogram of Quetta's twelve months, drawn with seaborn | [`code_4_9.py`](code_4_9.py) |
-| 4.10 | A scatter chart of two towns, one dot for each month | [`code_4_10.py`](code_4_10.py) |
+| 4.9 | A seaborn histogram of Quetta's twelve months | [`code_4_9.py`](code_4_9.py) |
+| 4.10 | A scatter chart of two towns | [`code_4_10.py`](code_4_10.py) |
 | 4.11 | Learning a line from Quetta and Sibi with linear_regression() | [`code_4_11.py`](code_4_11.py) |
 | 4.12 | An honest chart of a school's electricity use | [`code_4_12.py`](code_4_12.py) |
 
