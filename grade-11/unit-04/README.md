@@ -38,9 +38,9 @@ To see every program of the unit in one place, open [`unit-04.ipynb`](unit-04.ip
 
 | Code | Title | File |
 |---|---|---|
-| 4.1 | Dijkstra's algorithm finds the cheapest route on the nine-square grid | [`code_4_1.py`](code_4_1.py) |
-| 4.2 | A cobot chooses its speed from its distance and force readings | [`code_4_2.py`](code_4_2.py) |
-| 4.3 | NumPy finds the fruit pixels, the dark spots and the pick point | [`code_4_3.py`](code_4_3.py) |
+| 4.1 | The cheapest route on the nine-square grid | [`code_4_1.py`](code_4_1.py) |
+| 4.2 | A cobot chooses its speed | [`code_4_2.py`](code_4_2.py) |
+| 4.3 | NumPy finds the fruit and its pick point | [`code_4_3.py`](code_4_3.py) |
 | 4.4 | The exoskeleton adds the missing help, up to the limit | [`code_4_4.py`](code_4_4.py) |
 
 ## Other files

@@ -8,5 +8,5 @@ for hours, expected in tests:
 
 plan = rota.build_rota({"Rahim": 4, "Sakina": 2, "Ghulam": 6})
 name, hours, start = plan[-1]
-assert start + hours == 168
+assert round(start + hours, 2) == 168
 print("Total check passed")

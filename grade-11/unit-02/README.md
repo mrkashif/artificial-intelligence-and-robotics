@@ -47,7 +47,7 @@ To see every program of the unit in one place, open [`unit-02.ipynb`](unit-02.ip
 | 2.11 | The module rota.py | [`code_2_11.py`](code_2_11.py) |
 | 2.12 | Printing the rota for the whole channel | [`code_2_12.py`](code_2_12.py) |
 | 2.13 | Test cases for the rota module | [`code_2_13.py`](code_2_13.py) |
-| 2.14 | The module batch.py with three methods | [`code_2_14.py`](code_2_14.py) |
+| 2.14 | The module batch.py with four methods | [`code_2_14.py`](code_2_14.py) |
 | 2.15 | Using the Batch class | [`code_2_15.py`](code_2_15.py) |
 | 2.16 | The module rack.py with a private attribute | [`code_2_16.py`](code_2_16.py) |
 | 2.17 | The module dried.py: inheritance and overriding | [`code_2_17.py`](code_2_17.py) |
